@@ -18,6 +18,7 @@
 - Context deduplicates anchor/core/working fragments before rendering text,
   constructing structured categories, accounting tokens, or recording seen IDs.
   Budget-excluded fragments remain available to a later recall.
+- Preserve long string reflect summaries by splitting oversized URL-free sentences before fragment creation, including Unicode-safe boundaries and normalization before redaction. URL-bearing sentences and single-fragment remember retain their existing truncation policy.
 
 ## [Unreleased]
 
@@ -143,10 +144,21 @@
 ### Fixed
 - Keep the external NLI timeout active through JSON response consumption and clear its timer after transport errors, preventing stalled response bodies from hanging contradiction detection. Cancel unread non-success response bodies before returning the null fallback.
 
+## Upstream AnchorMind history (before the fork)
+
+Everything below this heading, from 5.3.1 down, is the release history of the upstream
+project [AnchorMind](https://github.com/JinHo-von-Choi/anchormind) (formerly memento-mcp)
+by Jinho Choi and its contributors. It was carried over when this fork was imported from
+upstream commit `6e6afca` (2026-07-27). These are upstream releases, not releases of
+Weasley DeepMind, whose package version restarted at 1.0.0. Product, package, environment
+variable and metric names in these entries were mechanically replaced with this fork's
+names at import; the 5.0.0 rename entry is shown with its original upstream wording.
+Issue and pull request numbers in these entries (for example #30) refer to the upstream
+repository.
+
 ## [5.3.1] - 2026-07-27
 
 ### Fixed
-- Preserve long string reflect summaries by splitting oversized URL-free sentences before fragment creation, including Unicode-safe boundaries and normalization before redaction. URL-bearing sentences and single-fragment remember retain their existing truncation policy.
 - keywords-only recall에서 시맨틱 보조(L3kw) 결과가 정확 키워드 일치 파편을 랭킹에서 밀어내거나 tokenBudget 절단으로 소실시킬 수 있던 문제 수정 (#30). 정확 일치 파편에 절단 이전 랭킹 가산(`ranking.exactKeywordBoost`, 기본 0.35)을 적용하고, 절단을 슬롯 보장 방식(정확 일치 예산 50% 선점, 시맨틱 보조 25% 몫 보장, 잔여 경쟁)으로 확장했다. text/mixed 쿼리의 절단 동작은 변경 없다.
 - explanations의 `semantic_similarity` 사유가 `L3kw` 세그먼트 회수 파편에도 부여된다.
 
@@ -223,10 +235,10 @@
 ## [5.0.0] - 2026-07-14
 
 ### Changed
-- 프로젝트명을 weasley-deepmind로 변경 (패키지명 weasley-deepmind). weasley-deepmind라는 이름이 다수의 동명·유사 프로젝트와 겹쳐 개명했으며, 도구명·환경 변수(WEASLEY_DEEPMIND_*)·DB 스키마·API 경로·키 형식(wdm_) 등 런타임 계약은 모두 그대로다 (Breaking 없음).
-- CLI bin에 `weasley-deepmind` 명령 추가. 기존 `weasley-deepmind` 명령은 별칭으로 유지.
-- MCP initialize 응답의 serverInfo.name을 `weasley-deepmind-server`로 변경 (표시 메타데이터).
-- admin 콘솔·로그인 화면 브랜딩과 README 로고를 weasley-deepmind로 교체.
+- 프로젝트명을 AnchorMind로 변경 (패키지명 anchormind-mcp). memento-mcp라는 이름이 다수의 동명·유사 프로젝트와 겹쳐 개명했으며, 도구명·환경 변수(MEMENTO_*)·DB 스키마·API 경로·키 형식(mmcp_) 등 런타임 계약은 모두 그대로다 (Breaking 없음).
+- CLI bin에 `anchormind` 명령 추가. 기존 `memento-mcp` 명령은 별칭으로 유지.
+- MCP initialize 응답의 serverInfo.name을 `anchormind-server`로 변경 (표시 메타데이터).
+- admin 콘솔·로그인 화면 브랜딩과 README 로고를 AnchorMind로 교체.
 - README·SKILL.md·docs 전반의 표기를 현행 코드 기준으로 정비.
 
 ## [4.10.0] - 2026-07-14

@@ -1,4 +1,26 @@
 Weasley DeepMind
-Copyright 2026 Weasley Open Source
+Copyright 2026 potatohoney-p
 
-This product includes software developed by Weasley Open Source.
+This product is a modified version of AnchorMind (formerly memento-mcp),
+Copyright 2026 Jinho Choi, https://github.com/JinHo-von-Choi/anchormind
+
+It was imported from upstream commit 6e6afca (2026-07-27), when AnchorMind
+was distributed under the Apache License, Version 2.0. The upstream git
+history was not carried into this repository. Upstream changes made after
+the import, including the upstream relicensing to AGPL-3.0 on 2026-11-10,
+are not part of this product.
+
+Changes made in this fork by potatohoney-p (2026):
+- renamed the product, npm package, CLI, environment variables and metrics;
+- added a stdio MCP transport (lib/cli/stdio.js);
+- made HTTP authentication fail closed and limited the authentication
+  opt-out to loopback listeners (lib/auth.js, lib/network-safety.js);
+- made the updater refuse to update a dirty git checkout;
+- fixed recall, linking, amendment, history and token-budget defects,
+  each with regression tests;
+- added embedding-free durable keyword recall and an offline
+  correction/retraction recall evaluation (scripts/evaluate-recall.js).
+
+Source files changed in this fork carry a "Modified by potatohoney-p (2026)"
+line below the original author line. See docs/DIFFERENCES_FROM_UPSTREAM.md
+for the import details and the list of changes.

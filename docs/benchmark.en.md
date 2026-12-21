@@ -1,6 +1,8 @@
 # Benchmark Report
 
-Based on [LongMemEval-S](https://arxiv.org/abs/2407.15460) benchmark. Full evaluation code: [longmemeval-weasley_deepmind](https://github.com/potatohoney-p/longmemeval-weasley_deepmind)
+> **Upstream measurement.** This report was written by Jinho Choi for the upstream project (then memento-mcp, now [AnchorMind](https://github.com/JinHo-von-Choi/anchormind)) and is dated 2026-03-29, before this fork was imported from upstream commit `6e6afca` (2026-07-27). It has not been re-run on Weasley DeepMind, and the code it measured predates every change made in this fork. Reproducing it needs paid providers (OpenAI embeddings; Gemini 2.5 Flash as reader and judge). The evaluation-code repository the report linked to (`JinHo-von-Choi/longmemeval-memento`) returned HTTP 404 on 2026-12-21, so the link was removed. System names in this report are the upstream names. For the evaluation that was run on this fork, see [bench/RESULTS.md](../bench/RESULTS.md).
+
+Based on [LongMemEval-S](https://arxiv.org/abs/2407.15460) benchmark. Full evaluation code: `JinHo-von-Choi/longmemeval-memento` (link removed: HTTP 404 on 2026-12-21).
 
 Date: 2026-03-29
 Evaluator: Jinho Choi
@@ -12,7 +14,7 @@ Evaluator: Jinho Choi
 | Dataset | LongMemEval_S (500 questions, 6 types + abstention) |
 | Ingestion | round_direct (turn-pair verbatim, 300 char truncation) |
 | Storage | PostgreSQL bulk INSERT, pgvector embeddings via OpenAI text-embedding-3-small |
-| Retrieval | weasley-deepmind recall API (3-layer cascade: L1 Redis, L2 PostgreSQL GIN, L3 pgvector HNSW) |
+| Retrieval | memento-mcp recall API (3-layer cascade: L1 Redis, L2 PostgreSQL GIN, L3 pgvector HNSW) |
 | Top-K | 5 |
 | Reader | Gemini 2.5 Flash (direct method, no chain-of-thought) |
 | Judge | Gemini 2.5 Flash (LongMemEval official prompts ported verbatim) |
@@ -72,9 +74,9 @@ Gap = retrieval recall - QA accuracy. Large gaps indicate the reader fails to ex
 
 ### Retrieval Strengths
 
-weasley-deepmind's pgvector semantic search achieves 88.3% recall_any@5 across all question types. This is competitive with dense retrievers reported in the LongMemEval paper (Stella 1.5B: ~0.7-0.8 range at similar K values). The fragment-based atomic storage with OpenAI embeddings provides strong semantic matching.
+AnchorMind's pgvector semantic search achieves 88.3% recall_any@5 across all question types. This is competitive with dense retrievers reported in the LongMemEval paper (Stella 1.5B: ~0.7-0.8 range at similar K values). The fragment-based atomic storage with OpenAI embeddings provides strong semantic matching.
 
-Multi-session (98.3%) and knowledge-update (97.2%) retrieval is near-perfect, indicating that weasley-deepmind handles cross-session information distribution and temporal updates well at the retrieval level.
+Multi-session (98.3%) and knowledge-update (97.2%) retrieval is near-perfect, indicating that AnchorMind handles cross-session information distribution and temporal updates well at the retrieval level.
 
 ### Retrieval Weaknesses
 

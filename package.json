@@ -1,7 +1,7 @@
 {
   "name": "weasley-deepmind",
   "version": "1.0.0",
-  "description": "A secure, fragment-based memory MCP server from Weasley Open Source.",
+  "description": "Fragment-based memory MCP server; a modified fork of AnchorMind (formerly memento-mcp) by Jinho Choi.",
   "type": "module",
   "main": "server.js",
   "exports": "./server.js",
@@ -54,6 +54,12 @@
   "homepage": "https://github.com/potatohoney-p/weasley-deepmind#readme",
   "author": "Weasley Open Source <potatohoney.p@gmail.com>",
   "license": "Apache-2.0",
+  "contributors": [
+    {
+      "name": "Jinho Choi",
+      "url": "https://github.com/JinHo-von-Choi/anchormind"
+    }
+  ],
   "keywords": [
     "weasley",
     "mcp",

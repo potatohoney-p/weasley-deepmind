@@ -1,7 +1,10 @@
 # upstream-porting 운영 가이드
 
 작성자: 최진호
+Modified by potatohoney-p (2026)
 작성일: 2026-05-13
+
+> **Note (Weasley DeepMind fork).** This guide was written by the upstream author for [AnchorMind](https://github.com/JinHo-von-Choi/anchormind). "This repository" in the text below means the upstream AnchorMind repository and its kunkunGames fork, not Weasley DeepMind. Weasley DeepMind was imported once from upstream commit `6e6afca` (2026-07-27) and does not port upstream changes. Upstream code dated after 2026-11-10 is licensed AGPL-3.0 and must not be ported into this Apache-2.0 repository. See [DIFFERENCES_FROM_UPSTREAM.md](../DIFFERENCES_FROM_UPSTREAM.md).
 
 ---
 

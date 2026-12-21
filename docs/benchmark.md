@@ -1,9 +1,11 @@
 # 벤치마크 리포트
 
-[LongMemEval-S](https://arxiv.org/abs/2407.15460) 벤치마크 기반. 전체 평가 코드: [longmemeval-weasley_deepmind](https://github.com/potatohoney-p/longmemeval-weasley_deepmind)
+> **Upstream measurement.** This report was written by Jinho Choi for the upstream project (then memento-mcp, now [AnchorMind](https://github.com/JinHo-von-Choi/anchormind)) and is dated 2026-03-29, before this fork was imported from upstream commit `6e6afca` (2026-07-27). It has not been re-run on Weasley DeepMind, and the code it measured predates every change made in this fork. Reproducing it needs paid providers (OpenAI embeddings; Gemini 2.5 Flash as reader and judge). The evaluation-code repository the report linked to (`JinHo-von-Choi/longmemeval-memento`) returned HTTP 404 on 2026-12-21, so the link was removed. System names in this report are the upstream names. For the evaluation that was run on this fork, see [bench/RESULTS.md](../bench/RESULTS.md).
+
+[LongMemEval-S](https://arxiv.org/abs/2407.15460) 벤치마크 기반. 전체 평가 코드: `JinHo-von-Choi/longmemeval-memento` (link removed: HTTP 404 on 2026-12-21).
 
 일자: 2026-03-29
-평가자: Weasley Open Source
+평가자: 최진호
 
 ## 구성
 
@@ -12,7 +14,7 @@
 | 데이터셋 | LongMemEval_S (500개 질문, 6개 유형 + abstention) |
 | 수집 방식 | round_direct (턴 쌍 원문 그대로, 300자 절단) |
 | 저장소 | PostgreSQL bulk INSERT, OpenAI text-embedding-3-small을 통한 pgvector 임베딩 |
-| 검색 | weasley-deepmind recall API (3계층 캐스케이드: L1 Redis, L2 PostgreSQL GIN, L3 pgvector HNSW) |
+| 검색 | memento-mcp recall API (3계층 캐스케이드: L1 Redis, L2 PostgreSQL GIN, L3 pgvector HNSW) |
 | Top-K | 5 |
 | 리더 | Gemini 2.5 Flash (direct 방식, chain-of-thought 미사용) |
 | 평가자 | Gemini 2.5 Flash (LongMemEval 공식 프롬프트 그대로 이식) |
@@ -72,9 +74,9 @@ L1과 L2가 0%인 이유는 round_direct 수집 방식이 세션 ID와 날짜를
 
 ### 검색 강점
 
-weasley-deepmind의 pgvector 시맨틱 검색은 전체 질문 유형에 걸쳐 88.3%의 recall_any@5를 달성한다. 이는 LongMemEval 논문에 보고된 dense retriever(Stella 1.5B: 유사 K 값에서 ~0.7-0.8 범위)와 경쟁력 있는 수준이다. OpenAI 임베딩을 사용한 파편 기반 원자적 저장이 강력한 시맨틱 매칭을 제공한다.
+AnchorMind의 pgvector 시맨틱 검색은 전체 질문 유형에 걸쳐 88.3%의 recall_any@5를 달성한다. 이는 LongMemEval 논문에 보고된 dense retriever(Stella 1.5B: 유사 K 값에서 ~0.7-0.8 범위)와 경쟁력 있는 수준이다. OpenAI 임베딩을 사용한 파편 기반 원자적 저장이 강력한 시맨틱 매칭을 제공한다.
 
-multi-session(98.3%)과 knowledge-update(97.2%) 검색은 거의 완벽하며, weasley-deepmind가 검색 수준에서 세션 간 정보 분산과 시간적 업데이트를 잘 처리함을 보여준다.
+multi-session(98.3%)과 knowledge-update(97.2%) 검색은 거의 완벽하며, AnchorMind가 검색 수준에서 세션 간 정보 분산과 시간적 업데이트를 잘 처리함을 보여준다.
 
 ### 검색 약점
 

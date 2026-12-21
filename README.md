@@ -6,7 +6,11 @@
 
 Weasley DeepMind is a self-hosted memory server for AI agents. It stores small, typed memory fragments, links related evidence, and recalls the right context through MCP without forcing an entire conversation history back into every prompt.
 
-It is part of the **Weasley Open Source** family and is released under Apache-2.0.
+## Origin and credits
+
+Weasley DeepMind is a modified fork of [AnchorMind](https://github.com/JinHo-von-Choi/anchormind) (formerly memento-mcp) by Jinho Choi (Apache-2.0), imported from upstream commit `6e6afca` (2026-07-27). The upstream git history was not carried into this repository. See [docs/DIFFERENCES_FROM_UPSTREAM.md](docs/DIFFERENCES_FROM_UPSTREAM.md).
+
+Most of this code base is upstream code: about 93% of the text lines at commit `762f5c7` match the upstream files at `6e6afca` (method and figures in the differences document). The work done in this fork is the stdio transport, fail-closed HTTP authentication with a loopback-only opt-out, the updater's refusal to touch a dirty git checkout, a series of recall, linking, amendment and token-budget correctness fixes with regression tests (October 2026), embedding-free durable keyword recall, and the [offline recall evaluation](bench/RESULTS.md). Upstream releases after 2026-11-10 are licensed AGPL-3.0 and are not included.
 
 ## Why DeepMind
 
@@ -150,6 +154,9 @@ Architecture and operations details live in [docs/architecture.en.md](docs/archi
 
 ## License
 
-Copyright 2026 Weasley Open Source.
+Licensed under the [Apache License 2.0](LICENSE).
 
-Licensed under the [Apache License 2.0](LICENSE). See [NOTICE](NOTICE) for attribution information.
+Copyright 2026 Jinho Choi (AnchorMind, the upstream project).
+Modifications copyright 2026 potatohoney-p.
+
+See [NOTICE](NOTICE) for the attribution notice and a summary of the changes made in this fork.
