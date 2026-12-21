@@ -139,6 +139,12 @@
 
 - Preserve actual locked pre-update link weight and confidence in reconsolidation history, including clamp boundaries; add transaction and migrated-PostgreSQL regressions.
 
+## Unreleased — link write atomicity
+
+### Fixed
+- Keep edge upserts and both adjacency updates in the same transaction. Adjacency
+  failures now roll back and reject the complete link operation, including batches.
+
 ## Unreleased
 
 ### Fixed
@@ -1655,9 +1661,3 @@ LLM_FALLBACKS='[
 - GC search_events older than 30 days in consolidation cycle
 - Context seen-ids deduplication
 - Quality improvements
-
-
-
-### Link write atomicity (unreleased)
-- Keep edge upserts and both adjacency updates in the same transaction. Adjacency
-  failures now roll back and reject the complete link operation, including batches.
