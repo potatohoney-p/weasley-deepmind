@@ -19,7 +19,7 @@ Most of this code base is upstream code: about 93% of the text lines at commit `
 - **MCP-native.** Use a local stdio process or the Streamable HTTP endpoint at `/mcp`.
 - **Fail-closed HTTP security.** The HTTP server rejects requests when no access key is configured. Authentication can only be disabled explicitly for local development.
 - **Self-hosted data.** PostgreSQL is the system of record. Redis and external embedding or LLM providers are optional.
-- **Operationally ready.** Migrations are serialized with a PostgreSQL advisory lock, secrets are redacted from logs, and updates refuse dirty Git checkouts.
+- **Operational safeguards.** Migrations are serialized with a PostgreSQL advisory lock, secrets are redacted from logs, and updates refuse dirty Git checkouts.
 
 ## Requirements
 
@@ -39,6 +39,8 @@ for a recorded run.
 ```bash
 npm install --global weasley-deepmind
 ```
+
+The only published npm version, `weasley-deepmind@1.0.0` (2026-08-02), was built from the launch commit `956b122`. It predates the upstream attribution restored in this repository and the October 2026 fixes on `main`; to run the current code, use [Run the repository locally](#run-the-repository-locally).
 
 Create a PostgreSQL database with pgvector, then configure the connection:
 

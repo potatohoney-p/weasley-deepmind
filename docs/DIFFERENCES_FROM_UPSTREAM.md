@@ -26,8 +26,10 @@ Files that differ from upstream carry `Modified by potatohoney-p (2026)` (or
 
 These measurements come from the portfolio audit of 2026-12-21, which cloned the
 upstream repository and compared it with this repository at `762f5c7` (the main
-branch before the attribution fixes). The git blame row was re-run for this
-document and can be reproduced with this repository alone.
+branch before the attribution fixes). The git blame row can be reproduced with
+this repository alone. Its figures are from a re-run on macOS; an earlier
+version of this document, from a run on Windows, reported a total 2 lines
+higher with the same percentages.
 
 - **Import base.** An exact blob-SHA scan compared root `30d0530` with every
   upstream commit on every branch. `6e6afca` and `29a31b7` tie at 597
@@ -49,7 +51,7 @@ document and can be reproduced with this repository alone.
 | --- | --- |
 | difflib line matching against the same-path upstream file, brand-normalized | 116,809 of 125,551 text lines (93.04%) match upstream; 8,742 (6.96%) are new or changed |
 | multiset of non-blank, whitespace-collapsed, brand-normalized lines (independent verification) | 92.84% of 107,432 non-blank lines match upstream; 7.16% do not |
-| `git blame -w` at `762f5c7`, last commit touching each line (re-run 2026-12-21, command below) | 114,053 of 124,840 lines (91.36%) from the import commit `30d0530`; 3,855 (3.09%) from the launch commit `956b122`, mostly the rename; 6,932 (5.55%) from the 41 later commits |
+| `git blame -w` at `762f5c7`, last commit touching each line (re-run 2026-12-21, command below) | 114,053 of 124,838 lines (91.36%) from the import commit `30d0530`; 3,855 (3.09%) from the launch commit `956b122`, mostly the rename; 6,930 (5.55%) from later commits: 6,865 from the 41 later non-merge commits and 65 from conflict resolution in the merge commit `a4c744b` |
 | function, class and method names in `lib/`, `bin/`, `scripts/`, `server.js` | all 990 upstream identifiers are still present; 31 of 1,021 (3.0%) are new |
 | test titles | 2,927 of 3,174 (92.2%) are shared with upstream; 247 are new |
 
@@ -85,8 +87,11 @@ All commits after the import were authored by potatohoney-p. The table lists
 every non-merge commit from the import to `762f5c7`, from
 `git log --reverse --no-merges --numstat --date=short 30d0530..762f5c7`
 (files = files touched, + / - = added and deleted lines). The three merge
-commits `a4c744b`, `8c8e31d` and `762f5c7` (2026-10-29) only merge these
-commits and are not listed.
+commits `a4c744b`, `8c8e31d` and `762f5c7` (2026-10-29) merge these commits
+and are not listed; `a4c744b` also resolves merge conflicts, which leaves 65
+lines attributed to it by `git blame` (30 in `CHANGELOG.md`, the rest in four
+test files, `docs/features.md`, `docs/api-reference.en.md` and
+`lib/memory/read/ContextBuilder.js`).
 
 | Commit | Date | Summary | Files | + | - |
 |---|---|---|---:|---:|---:|
@@ -184,6 +189,13 @@ counted here.
   section, the CHANGELOG (upstream history marked from 5.3.1 down) and the
   upstream benchmark reports (`docs/benchmark.md`, `docs/benchmark.en.md`,
   labeled as upstream measurements) were corrected in the same branch.
+- Package metadata: the `package.json` and `server.json` descriptions name
+  AnchorMind and Jinho Choi, `package.json` lists Jinho Choi under
+  `contributors`, and the `author` field names potatohoney-p instead of
+  "Weasley Open Source". The npm package `weasley-deepmind@1.0.0` was
+  published from `956b122` and does not include these corrections; npm and
+  MCP Registry metadata change only with a new release. Version numbers were
+  not changed in this branch.
 
 ## What remains upstream code
 

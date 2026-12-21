@@ -23,16 +23,17 @@ cold cache and once with the old cache payloads left in place (warm/stale).
 
 | Item | Value |
 | --- | --- |
-| Commit | `53dad81` on branch `portfolio-upgrade-2026-12`, clean working tree. The runtime code, scripts and lockfile are the same at the branch head; later commits change documentation and `package.json` metadata only. |
+| Commit | `53dad81` on branch `portfolio-upgrade-2026-12`, clean working tree. The runtime code, scripts and lockfile are the same at the branch head; later commits change only documentation, license notices and package metadata (`package.json`, `server.json`, `.github/FUNDING.yml`). |
 | Date | 2026-12-21 |
 | Environment | Windows 11 with Git Bash (MINGW64), Node.js 26.1.0, npm 11.13.0, dependencies installed with `npm ci` from the committed `package-lock.json`. The harness documentation targets Node.js 24, which is what CI uses. |
 | Command | `npm run --silent eval:recall > bench/results/eval-recall-current.json` |
 | Negative control | `node scripts/evaluate-recall.js --variant legacy-cache > bench/results/eval-recall-legacy-cache.json` |
 | Exit codes | 0 for the current code (all gates pass); 1 for the negative control, which is the expected result |
-| Corpus | `scripts/recall-eval/fixtures/instrument-revisions.json` (`instrument-revisions-v1`, corpus SHA-256 `24c0f80280ef1fe992a745b7b9276086c321764a36cd5d0bf6748a108049a0cb`) |
+| Corpus | `scripts/recall-eval/fixtures/instrument-revisions.json` (`instrument-revisions-v1`). The reports' `corpusSha256` field is `24c0f80280ef1fe992a745b7b9276086c321764a36cd5d0bf6748a108049a0cb`: the harness hashes `JSON.stringify` of the parsed corpus (`scripts/recall-eval/evaluate.js`), not the file bytes. The SHA-256 of the fixture file itself is `f425c344c26a091637e238d620078eacb5e103d986da12f358f82ed8fdbf1717`. |
 | n | 90 cases = 3 scenarios (English, Korean, Japanese) x 5 checkpoints x 3 content-token budgets (8, 32, 256) x 2 cache modes (cold, warm/stale). The corpus has 21 events. |
 | Reports | [results/eval-recall-current.json](results/eval-recall-current.json) (SHA-256 `01c694b0e8961286e6087a1477c678f0b63f7cb63bc49db672e6577da8bec9ff`) and [results/eval-recall-legacy-cache.json](results/eval-recall-legacy-cache.json) (SHA-256 `7c9ab90524ad7f22502ef500beaa7c813d902514f0b39823e5be5eb304870449`), hashed as generated, with LF line endings |
 | Repeatability | A second run of the current variant produced a byte-identical report. Both reports are also byte-identical to the ones produced at `762f5c7` during the portfolio audit earlier the same day. |
+| Reproduction on a second platform | Same day, at `58d7a3a` on this branch (runtime code, scripts and lockfile unchanged since `53dad81`): macOS 27 (arm64, Apple M6), Node.js 26.15.1, npm 11.21.3, `npm ci`. The current variant exited 0 and the negative control exited 1, and both reports were byte-identical to the committed ones (same SHA-256 values as above). |
 | Related test | `tests/unit/offline-recall-eval.test.js`: 8 tests, 8 pass (part of `npm test`) |
 
 ### Results
