@@ -881,14 +881,12 @@ Mode가 미지정이거나 NULL이면 RBAC 기반 기존 권한 체계만 적용
 
 ### 전체 테스트 (DB 불필요)
 ```bash
-npm test          # Jest (tests/*.test.js) + node:test (tests/unit/*.test.js) 순차 실행. tests/unit/은 node:test 전용이며 Jest에서 제외된다.
+npm test          # node:test — tests/unit/*.test.js, tests/unit/**/*.test.js. Jest는 사용하지 않는다.
 ```
 
 개별 실행:
 ```bash
-npm run test:jest        # Jest — tests/*.test.js
-npm run test:unit:node   # node:test — tests/unit/*.test.js
-npm run test:integration # node:test — tests/integration/*.test.js + tests/e2e/*.test.js
+npm run test:integration # node:test — tests/integration/*.test.js + tests/e2e/*.test.js (DB가 없으면 DB 필요 케이스는 skip)
 ```
 
 ### E2E 테스트 (PostgreSQL 필요)
@@ -905,7 +903,7 @@ DATABASE_URL=postgresql://user:pass@host:port/db npm run test:e2e
 
 ### CI 전체 (DB 필요)
 ```bash
-npm run test:ci          # npm test + test:e2e
+npm run test:ci          # npm test && npm run test:integration
 ```
 
 ---

@@ -861,14 +861,12 @@ Even if a client reconnects without `Mcp-Session-Id`, the server automatically r
 
 ### Full test suite (no DB required)
 ```bash
-npm test          # Jest (tests/*.test.js) + node:test (tests/unit/*.test.js) sequential. tests/unit/ is node:test exclusive and excluded from Jest.
+npm test          # node:test -- tests/unit/*.test.js and tests/unit/**/*.test.js. The project does not use Jest.
 ```
 
 Individual runs:
 ```bash
-npm run test:jest        # Jest -- tests/*.test.js
-npm run test:unit:node   # node:test -- tests/unit/*.test.js
-npm run test:integration # node:test -- tests/integration/*.test.js + tests/e2e/*.test.js
+npm run test:integration # node:test -- tests/integration/*.test.js + tests/e2e/*.test.js (DB-required cases skip without a database)
 ```
 
 ### E2E tests (PostgreSQL required)
@@ -883,7 +881,7 @@ Using an existing DB connection:
 DATABASE_URL=postgresql://user:pass@host:port/db npm run test:e2e
 ```
 
-### Full CI (DB + Redis required)
+### Full CI (DB required)
 ```bash
 npm run test:ci          # npm test && npm run test:integration
 ```
