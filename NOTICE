@@ -21,6 +21,10 @@ Changes made in this fork by potatohoney-p (2026):
 - added embedding-free durable keyword recall and an offline
   correction/retraction recall evaluation (scripts/evaluate-recall.js).
 
-Source files changed in this fork carry a "Modified by potatohoney-p (2026)"
-line below the original author line. See docs/DIFFERENCES_FROM_UPSTREAM.md
-for the import details and the list of changes.
+Upstream files changed in this fork carry a "Modified by potatohoney-p
+(2026)" line: below the original author line where the upstream file has
+one, otherwise as a comment near the top of the file. The changed upstream
+files without that line (Markdown documents that have no upstream author
+line, JSON files, which have no comment syntax, and LICENSE, which has its
+own modifications line) are listed in docs/DIFFERENCES_FROM_UPSTREAM.md,
+together with the import details and the list of changes.

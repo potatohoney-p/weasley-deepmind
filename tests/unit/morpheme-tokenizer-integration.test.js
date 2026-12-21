@@ -1,3 +1,4 @@
+// Modified by potatohoney-p (2026) from AnchorMind (Apache-2.0); see NOTICE.
 import { test, describe } from "node:test";
 import assert             from "node:assert/strict";
 import { MorphemeIndex }  from "../../lib/memory/embedding/MorphemeIndex.js";

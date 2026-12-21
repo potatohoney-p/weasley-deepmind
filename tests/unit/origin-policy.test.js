@@ -1,3 +1,4 @@
+// Modified by potatohoney-p (2026) from AnchorMind (Apache-2.0); see NOTICE.
 /**
  * Origin 정책 단위 테스트
  *

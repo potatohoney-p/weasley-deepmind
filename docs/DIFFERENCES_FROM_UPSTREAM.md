@@ -21,6 +21,10 @@ the upstream project and summarizes the changes, and source files keep the
 upstream author line (`작성자: 최진호`, or `author: 최진호` in YAML front matter).
 Files that differ from upstream carry `Modified by potatohoney-p (2026)` (or
 `modified_by: potatohoney-p (2026)` in front matter) right after that line.
+Changed upstream files that have no such author line carry a
+`Modified by potatohoney-p (2026) from AnchorMind (Apache-2.0); see NOTICE.`
+comment near the top instead, except Markdown documents, JSON files and
+`LICENSE`; both groups are listed under "What remains upstream code" below.
 
 ## How the import base and the overlap were measured
 
@@ -184,6 +188,13 @@ counted here.
   `Modified by potatohoney-p (2026)` line (174 found by the restoration script,
   plus `docs/operations/upstream-porting.md`, which then received a note that it
   describes the upstream workflow); 303 are identical to upstream and do not. `docs/Requirements.md` was deleted at import and was not restored.
+- A follow-up commit on the same branch added a
+  `Modified by potatohoney-p (2026)` comment near the top of the 41 changed
+  upstream files that have no upstream author line but accept comments
+  (JavaScript, shell, YAML, the Dockerfile, the dotenv templates and the
+  admin console HTML). The 27 changed upstream files left without the line
+  (23 Markdown documents, 3 JSON files and `LICENSE`) are listed under
+  "What remains upstream code" below.
 - `LICENSE` is the upstream text verbatim plus one line,
   `Modifications copyright 2026 potatohoney-p`. `NOTICE`, the README license
   section, the CHANGELOG (upstream history marked from 5.3.1 down) and the
@@ -217,7 +228,8 @@ File-level status of the working tree on this branch, compared with upstream
 | --- | --- |
 | From upstream, identical to `6e6afca` | 387 (303 with an author line, 84 without) |
 | From upstream, changed in this fork, author line plus `Modified by` line | 175 |
-| From upstream, changed in this fork, no author line in the file (listed below) | 68 |
+| From upstream, changed in this fork, no upstream author line, `Modified by` comment added (listed below) | 41 |
+| From upstream, changed in this fork, no upstream author line, no `Modified by` line (listed below) | 27 |
 | New in this fork | 92 (88 at `762f5c7`, plus this document and the 3 files under `bench/`) |
 | Upstream files not in this repository | 15 (listed below) |
 
@@ -229,51 +241,29 @@ The new files are mostly tests (34 in `tests/unit/`, 15 in `tests/e2e/`, 2 in
 `SECURITY.md`, `CODE_OF_CONDUCT.md` and two images.
 
 <details>
-<summary>Upstream files changed in this fork that have no author line (68)</summary>
+<summary>Upstream files changed in this fork that have no upstream author line, with a `Modified by` comment (41)</summary>
 
-These files cannot carry the per-file notice because the upstream file has no
-author line (or, for JSON, no comment syntax). This list is the change notice
-for them.
+These files had no `작성자: 최진호` author line upstream, so there was no line to
+put the notice under. Each now carries a `Modified by potatohoney-p (2026)`
+comment near the top: a `#`, `//` or `<!-- -->` comment line, or, in
+`tests/unit/mcp-protocol-reanchor-integration.test.js`, a line under its
+upstream `작성자: codex` author line.
 
 - `.env.example`
 - `.env.test`
 - `.github/FUNDING.yml`
-- `.github/ISSUE_TEMPLATE/bug_report.md`
-- `.github/pull_request_template.md`
 - `.github/workflows/e2e-local-embed.yml`
 - `.github/workflows/test.yml`
-- `CHANGELOG.md`
-- `CONTRIBUTING.md`
 - `Dockerfile`
-- `LICENSE`
-- `README.en.md`
-- `README.md`
-- `SKILL.md`
 - `assets/admin/index.html`
 - `docker-compose.dev.yml`
 - `docker-compose.test.yml`
-- `docs/INSTALL.en.md`
-- `docs/INSTALL.md`
-- `docs/admin-console-guide.md`
-- `docs/api-reference.en.md`
-- `docs/architecture.en.md`
-- `docs/benchmark.en.md`
-- `docs/benchmark.md`
-- `docs/cli.en.md`
-- `docs/cli.md`
-- `docs/concurrency.md`
-- `docs/configuration.en.md`
-- `docs/configuration.md`
-- `docs/features.md`
-- `docs/internals.en.md`
-- `docs/internals.md`
 - `lib/cli/backfill.js`
 - `lib/cli/cleanup.js`
 - `lib/cli/completion.js`
 - `lib/cli/migrate.js`
 - `lib/cli/serve.js`
 - `lib/cli/update.js`
-- `lib/memory/modes/onboarding.json`
 - `lib/opencode.js`
 - `lib/tool-registry.js`
 - `lib/tools/index.js`
@@ -284,10 +274,7 @@ for them.
 - `lib/updater/install-detector.js`
 - `lib/updater/update-executor.js`
 - `lib/updater/version-checker.js`
-- `package-lock.json`
-- `package.json`
 - `setup.sh`
-- `tests/README.md`
 - `tests/unit/admin-test-helper.js`
 - `tests/unit/cache.test.js`
 - `tests/unit/cli-completion.test.js`
@@ -303,6 +290,44 @@ for them.
 - `tests/unit/streamable-sse.test.js`
 - `tests/unit/tenant-isolation.test.js`
 - `tests/unit/update-executor.test.js`
+
+</details>
+
+<details>
+<summary>Upstream files changed in this fork without a `Modified by` line (27)</summary>
+
+JSON has no comment syntax, `LICENSE` keeps the upstream text plus its own
+`Modifications copyright 2026 potatohoney-p` line, and the Markdown documents
+have no upstream author line to put the notice under. This list is the
+change notice for them.
+
+- `.github/ISSUE_TEMPLATE/bug_report.md`
+- `.github/pull_request_template.md`
+- `CHANGELOG.md`
+- `CONTRIBUTING.md`
+- `LICENSE`
+- `README.en.md`
+- `README.md`
+- `SKILL.md`
+- `docs/INSTALL.en.md`
+- `docs/INSTALL.md`
+- `docs/admin-console-guide.md`
+- `docs/api-reference.en.md`
+- `docs/architecture.en.md`
+- `docs/benchmark.en.md`
+- `docs/benchmark.md`
+- `docs/cli.en.md`
+- `docs/cli.md`
+- `docs/concurrency.md`
+- `docs/configuration.en.md`
+- `docs/configuration.md`
+- `docs/features.md`
+- `docs/internals.en.md`
+- `docs/internals.md`
+- `lib/memory/modes/onboarding.json`
+- `package-lock.json`
+- `package.json`
+- `tests/README.md`
 
 </details>
 

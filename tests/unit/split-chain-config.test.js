@@ -1,3 +1,4 @@
+// Modified by potatohoney-p (2026) from AnchorMind (Apache-2.0); see NOTICE.
 /**
  * Unit tests: split-stage LLM chain config resolution.
  */

@@ -2,6 +2,7 @@
  * MCP protocol-version 자가치유 — 실제 핸들러 통합 테스트
  *
  * 작성자: codex (계약 위임 구현)
+ * Modified by potatohoney-p (2026)
  * 작성일: 2026-07-26
  *
  * 배경 (findings/weasley-deepmind-protocol-mismatch-contract-20260725.md):

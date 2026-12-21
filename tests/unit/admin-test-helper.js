@@ -1,3 +1,4 @@
+// Modified by potatohoney-p (2026) from AnchorMind (Apache-2.0); see NOTICE.
 /**
  * admin.js 테스트 헬퍼 -- VM 기반 로딩
  *
