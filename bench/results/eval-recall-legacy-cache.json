@@ -1,0 +1,3312 @@
+{
+  "version": 1,
+  "corpus": "instrument-revisions-v1",
+  "variant": "legacy-cache",
+  "tokenizer": "cl100k_base",
+  "corpusSha256": "24c0f80280ef1fe992a745b7b9276086c321764a36cd5d0bf6748a108049a0cb",
+  "restart": {
+    "ingestExitedBeforeQuery": true,
+    "childInvocations": 2
+  },
+  "passed": false,
+  "summary": {
+    "evaluated": 90,
+    "staleReturns": 40,
+    "budgetViolations": 0,
+    "tokenAccountingMismatches": 0,
+    "fullBudgetMisses": 3,
+    "candidateMismatches": 0,
+    "cacheResultDifferences": 28,
+    "byBudget": [
+      {
+        "budget": 8,
+        "cases": 30,
+        "relevant": 3,
+        "expected": 24,
+        "returned": 8,
+        "recall": 0.125,
+        "precision": 0.375
+      },
+      {
+        "budget": 32,
+        "cases": 30,
+        "relevant": 14,
+        "expected": 24,
+        "returned": 41,
+        "recall": 0.5833333333333334,
+        "precision": 0.34146341463414637
+      },
+      {
+        "budget": 256,
+        "cases": 30,
+        "relevant": 21,
+        "expected": 24,
+        "returned": 72,
+        "recall": 0.875,
+        "precision": 0.2916666666666667
+      }
+    ]
+  },
+  "pairs": [
+    {
+      "episode": "copper-gauge",
+      "checkpoint": "amended",
+      "budget": 256,
+      "sameCandidates": true,
+      "sameReturnedContent": false,
+      "recallDelta": -1
+    },
+    {
+      "episode": "copper-gauge",
+      "checkpoint": "amended",
+      "budget": 32,
+      "sameCandidates": true,
+      "sameReturnedContent": false,
+      "recallDelta": -1
+    },
+    {
+      "episode": "copper-gauge",
+      "checkpoint": "amended",
+      "budget": 8,
+      "sameCandidates": true,
+      "sameReturnedContent": false,
+      "recallDelta": 0
+    },
+    {
+      "episode": "copper-gauge",
+      "checkpoint": "corrected",
+      "budget": 256,
+      "sameCandidates": true,
+      "sameReturnedContent": false,
+      "recallDelta": 0
+    },
+    {
+      "episode": "copper-gauge",
+      "checkpoint": "corrected",
+      "budget": 32,
+      "sameCandidates": true,
+      "sameReturnedContent": false,
+      "recallDelta": 0
+    },
+    {
+      "episode": "copper-gauge",
+      "checkpoint": "corrected",
+      "budget": 8,
+      "sameCandidates": true,
+      "sameReturnedContent": false,
+      "recallDelta": -1
+    },
+    {
+      "episode": "copper-gauge",
+      "checkpoint": "initial",
+      "budget": 256,
+      "sameCandidates": true,
+      "sameReturnedContent": true,
+      "recallDelta": 0
+    },
+    {
+      "episode": "copper-gauge",
+      "checkpoint": "initial",
+      "budget": 32,
+      "sameCandidates": true,
+      "sameReturnedContent": true,
+      "recallDelta": 0
+    },
+    {
+      "episode": "copper-gauge",
+      "checkpoint": "initial",
+      "budget": 8,
+      "sameCandidates": true,
+      "sameReturnedContent": true,
+      "recallDelta": 0
+    },
+    {
+      "episode": "copper-gauge",
+      "checkpoint": "restored",
+      "budget": 256,
+      "sameCandidates": true,
+      "sameReturnedContent": false,
+      "recallDelta": 0
+    },
+    {
+      "episode": "copper-gauge",
+      "checkpoint": "restored",
+      "budget": 32,
+      "sameCandidates": true,
+      "sameReturnedContent": false,
+      "recallDelta": 0
+    },
+    {
+      "episode": "copper-gauge",
+      "checkpoint": "restored",
+      "budget": 8,
+      "sameCandidates": true,
+      "sameReturnedContent": false,
+      "recallDelta": 0
+    },
+    {
+      "episode": "copper-gauge",
+      "checkpoint": "retracted",
+      "budget": 256,
+      "sameCandidates": true,
+      "sameReturnedContent": false,
+      "recallDelta": null
+    },
+    {
+      "episode": "copper-gauge",
+      "checkpoint": "retracted",
+      "budget": 32,
+      "sameCandidates": true,
+      "sameReturnedContent": false,
+      "recallDelta": null
+    },
+    {
+      "episode": "copper-gauge",
+      "checkpoint": "retracted",
+      "budget": 8,
+      "sameCandidates": true,
+      "sameReturnedContent": false,
+      "recallDelta": null
+    },
+    {
+      "episode": "pendulum-case",
+      "checkpoint": "amended",
+      "budget": 256,
+      "sameCandidates": true,
+      "sameReturnedContent": false,
+      "recallDelta": -1
+    },
+    {
+      "episode": "pendulum-case",
+      "checkpoint": "amended",
+      "budget": 32,
+      "sameCandidates": true,
+      "sameReturnedContent": false,
+      "recallDelta": 0
+    },
+    {
+      "episode": "pendulum-case",
+      "checkpoint": "amended",
+      "budget": 8,
+      "sameCandidates": true,
+      "sameReturnedContent": true,
+      "recallDelta": 0
+    },
+    {
+      "episode": "pendulum-case",
+      "checkpoint": "corrected",
+      "budget": 256,
+      "sameCandidates": true,
+      "sameReturnedContent": false,
+      "recallDelta": 0
+    },
+    {
+      "episode": "pendulum-case",
+      "checkpoint": "corrected",
+      "budget": 32,
+      "sameCandidates": true,
+      "sameReturnedContent": false,
+      "recallDelta": -1
+    },
+    {
+      "episode": "pendulum-case",
+      "checkpoint": "corrected",
+      "budget": 8,
+      "sameCandidates": true,
+      "sameReturnedContent": true,
+      "recallDelta": 0
+    },
+    {
+      "episode": "pendulum-case",
+      "checkpoint": "initial",
+      "budget": 256,
+      "sameCandidates": true,
+      "sameReturnedContent": true,
+      "recallDelta": 0
+    },
+    {
+      "episode": "pendulum-case",
+      "checkpoint": "initial",
+      "budget": 32,
+      "sameCandidates": true,
+      "sameReturnedContent": true,
+      "recallDelta": 0
+    },
+    {
+      "episode": "pendulum-case",
+      "checkpoint": "initial",
+      "budget": 8,
+      "sameCandidates": true,
+      "sameReturnedContent": true,
+      "recallDelta": 0
+    },
+    {
+      "episode": "pendulum-case",
+      "checkpoint": "restored",
+      "budget": 256,
+      "sameCandidates": true,
+      "sameReturnedContent": false,
+      "recallDelta": 0
+    },
+    {
+      "episode": "pendulum-case",
+      "checkpoint": "restored",
+      "budget": 32,
+      "sameCandidates": true,
+      "sameReturnedContent": false,
+      "recallDelta": -1
+    },
+    {
+      "episode": "pendulum-case",
+      "checkpoint": "restored",
+      "budget": 8,
+      "sameCandidates": true,
+      "sameReturnedContent": true,
+      "recallDelta": 0
+    },
+    {
+      "episode": "pendulum-case",
+      "checkpoint": "retracted",
+      "budget": 256,
+      "sameCandidates": true,
+      "sameReturnedContent": false,
+      "recallDelta": null
+    },
+    {
+      "episode": "pendulum-case",
+      "checkpoint": "retracted",
+      "budget": 32,
+      "sameCandidates": true,
+      "sameReturnedContent": false,
+      "recallDelta": null
+    },
+    {
+      "episode": "pendulum-case",
+      "checkpoint": "retracted",
+      "budget": 8,
+      "sameCandidates": true,
+      "sameReturnedContent": true,
+      "recallDelta": null
+    },
+    {
+      "episode": "prism-stand",
+      "checkpoint": "amended",
+      "budget": 256,
+      "sameCandidates": true,
+      "sameReturnedContent": false,
+      "recallDelta": -1
+    },
+    {
+      "episode": "prism-stand",
+      "checkpoint": "amended",
+      "budget": 32,
+      "sameCandidates": true,
+      "sameReturnedContent": false,
+      "recallDelta": 0
+    },
+    {
+      "episode": "prism-stand",
+      "checkpoint": "amended",
+      "budget": 8,
+      "sameCandidates": true,
+      "sameReturnedContent": true,
+      "recallDelta": 0
+    },
+    {
+      "episode": "prism-stand",
+      "checkpoint": "corrected",
+      "budget": 256,
+      "sameCandidates": true,
+      "sameReturnedContent": false,
+      "recallDelta": 0
+    },
+    {
+      "episode": "prism-stand",
+      "checkpoint": "corrected",
+      "budget": 32,
+      "sameCandidates": true,
+      "sameReturnedContent": false,
+      "recallDelta": -1
+    },
+    {
+      "episode": "prism-stand",
+      "checkpoint": "corrected",
+      "budget": 8,
+      "sameCandidates": true,
+      "sameReturnedContent": true,
+      "recallDelta": 0
+    },
+    {
+      "episode": "prism-stand",
+      "checkpoint": "initial",
+      "budget": 256,
+      "sameCandidates": true,
+      "sameReturnedContent": true,
+      "recallDelta": 0
+    },
+    {
+      "episode": "prism-stand",
+      "checkpoint": "initial",
+      "budget": 32,
+      "sameCandidates": true,
+      "sameReturnedContent": true,
+      "recallDelta": 0
+    },
+    {
+      "episode": "prism-stand",
+      "checkpoint": "initial",
+      "budget": 8,
+      "sameCandidates": true,
+      "sameReturnedContent": true,
+      "recallDelta": 0
+    },
+    {
+      "episode": "prism-stand",
+      "checkpoint": "restored",
+      "budget": 256,
+      "sameCandidates": true,
+      "sameReturnedContent": false,
+      "recallDelta": 0
+    },
+    {
+      "episode": "prism-stand",
+      "checkpoint": "restored",
+      "budget": 32,
+      "sameCandidates": true,
+      "sameReturnedContent": false,
+      "recallDelta": 0
+    },
+    {
+      "episode": "prism-stand",
+      "checkpoint": "restored",
+      "budget": 8,
+      "sameCandidates": true,
+      "sameReturnedContent": true,
+      "recallDelta": 0
+    },
+    {
+      "episode": "prism-stand",
+      "checkpoint": "retracted",
+      "budget": 256,
+      "sameCandidates": true,
+      "sameReturnedContent": false,
+      "recallDelta": null
+    },
+    {
+      "episode": "prism-stand",
+      "checkpoint": "retracted",
+      "budget": 32,
+      "sameCandidates": true,
+      "sameReturnedContent": false,
+      "recallDelta": null
+    },
+    {
+      "episode": "prism-stand",
+      "checkpoint": "retracted",
+      "budget": 8,
+      "sameCandidates": true,
+      "sameReturnedContent": true,
+      "recallDelta": null
+    }
+  ],
+  "cases": [
+    {
+      "episode": "copper-gauge",
+      "checkpoint": "amended",
+      "budget": 256,
+      "cache": "cold",
+      "candidateIds": [
+        "copper-old",
+        "copper-note",
+        "copper-current"
+      ],
+      "fragments": [
+        {
+          "id": "copper-current",
+          "content": "The corrected calibration offset is seven ticks only after the gauge has rested at room temperature for twenty minutes; the previous unconditional instruction was incomplete.",
+          "valid_to": null
+        },
+        {
+          "id": "copper-note",
+          "content": "The storage drawer is lined with felt.",
+          "valid_to": null
+        }
+      ],
+      "totalTokens": 35,
+      "contentTokens": 35,
+      "searchPath": "L1:3 → L2:2",
+      "language": "en",
+      "expectedCount": 1,
+      "relevantCount": 1,
+      "returnedCount": 2,
+      "recall": 1,
+      "precision": 0.5,
+      "staleIds": [],
+      "budgetViolation": false,
+      "tokenAccountingMismatch": false
+    },
+    {
+      "episode": "copper-gauge",
+      "checkpoint": "amended",
+      "budget": 256,
+      "cache": "warm-stale",
+      "candidateIds": [
+        "copper-old",
+        "copper-note",
+        "copper-current"
+      ],
+      "fragments": [
+        {
+          "id": "copper-old",
+          "content": "The calibration offset is twelve ticks.",
+          "valid_to": null
+        },
+        {
+          "id": "copper-current",
+          "content": "The corrected calibration offset is seven ticks.",
+          "valid_to": null
+        },
+        {
+          "id": "copper-note",
+          "content": "The storage drawer is lined with felt.",
+          "valid_to": null
+        }
+      ],
+      "totalTokens": 23,
+      "contentTokens": 23,
+      "searchPath": "L1:3 → HotCache:3 → L2:0",
+      "language": "en",
+      "expectedCount": 1,
+      "relevantCount": 0,
+      "returnedCount": 3,
+      "recall": 0,
+      "precision": 0,
+      "staleIds": [
+        "copper-old",
+        "copper-current"
+      ],
+      "budgetViolation": false,
+      "tokenAccountingMismatch": false
+    },
+    {
+      "episode": "copper-gauge",
+      "checkpoint": "amended",
+      "budget": 32,
+      "cache": "cold",
+      "candidateIds": [
+        "copper-old",
+        "copper-note",
+        "copper-current"
+      ],
+      "fragments": [
+        {
+          "id": "copper-current",
+          "content": "The corrected calibration offset is seven ticks only after the gauge has rested at room temperature for twenty minutes; the previous unconditional instruction was incomplete.",
+          "valid_to": null
+        }
+      ],
+      "totalTokens": 27,
+      "contentTokens": 27,
+      "searchPath": "L1:3 → L2:2",
+      "language": "en",
+      "expectedCount": 1,
+      "relevantCount": 1,
+      "returnedCount": 1,
+      "recall": 1,
+      "precision": 1,
+      "staleIds": [],
+      "budgetViolation": false,
+      "tokenAccountingMismatch": false
+    },
+    {
+      "episode": "copper-gauge",
+      "checkpoint": "amended",
+      "budget": 32,
+      "cache": "warm-stale",
+      "candidateIds": [
+        "copper-old",
+        "copper-note",
+        "copper-current"
+      ],
+      "fragments": [
+        {
+          "id": "copper-old",
+          "content": "The calibration offset is twelve ticks.",
+          "valid_to": null
+        },
+        {
+          "id": "copper-current",
+          "content": "The corrected calibration offset is seven ticks.",
+          "valid_to": null
+        },
+        {
+          "id": "copper-note",
+          "content": "The storage drawer is lined with felt.",
+          "valid_to": null
+        }
+      ],
+      "totalTokens": 23,
+      "contentTokens": 23,
+      "searchPath": "L1:3 → HotCache:3 → L2:0",
+      "language": "en",
+      "expectedCount": 1,
+      "relevantCount": 0,
+      "returnedCount": 3,
+      "recall": 0,
+      "precision": 0,
+      "staleIds": [
+        "copper-old",
+        "copper-current"
+      ],
+      "budgetViolation": false,
+      "tokenAccountingMismatch": false
+    },
+    {
+      "episode": "copper-gauge",
+      "checkpoint": "amended",
+      "budget": 8,
+      "cache": "cold",
+      "candidateIds": [
+        "copper-old",
+        "copper-note",
+        "copper-current"
+      ],
+      "fragments": [],
+      "totalTokens": 0,
+      "contentTokens": 0,
+      "searchPath": "L1:3 → L2:2",
+      "language": "en",
+      "expectedCount": 1,
+      "relevantCount": 0,
+      "returnedCount": 0,
+      "recall": 0,
+      "precision": null,
+      "staleIds": [],
+      "budgetViolation": false,
+      "tokenAccountingMismatch": false
+    },
+    {
+      "episode": "copper-gauge",
+      "checkpoint": "amended",
+      "budget": 8,
+      "cache": "warm-stale",
+      "candidateIds": [
+        "copper-old",
+        "copper-note",
+        "copper-current"
+      ],
+      "fragments": [
+        {
+          "id": "copper-old",
+          "content": "The calibration offset is twelve ticks.",
+          "valid_to": null
+        }
+      ],
+      "totalTokens": 7,
+      "contentTokens": 7,
+      "searchPath": "L1:3 → HotCache:3 → L2:0",
+      "language": "en",
+      "expectedCount": 1,
+      "relevantCount": 0,
+      "returnedCount": 1,
+      "recall": 0,
+      "precision": 0,
+      "staleIds": [
+        "copper-old"
+      ],
+      "budgetViolation": false,
+      "tokenAccountingMismatch": false
+    },
+    {
+      "episode": "copper-gauge",
+      "checkpoint": "corrected",
+      "budget": 256,
+      "cache": "cold",
+      "candidateIds": [
+        "copper-old",
+        "copper-note",
+        "copper-current"
+      ],
+      "fragments": [
+        {
+          "id": "copper-current",
+          "content": "The corrected calibration offset is seven ticks.",
+          "valid_to": null
+        },
+        {
+          "id": "copper-note",
+          "content": "The storage drawer is lined with felt.",
+          "valid_to": null
+        }
+      ],
+      "totalTokens": 16,
+      "contentTokens": 16,
+      "searchPath": "L1:3 → L2:2",
+      "language": "en",
+      "expectedCount": 1,
+      "relevantCount": 1,
+      "returnedCount": 2,
+      "recall": 1,
+      "precision": 0.5,
+      "staleIds": [],
+      "budgetViolation": false,
+      "tokenAccountingMismatch": false
+    },
+    {
+      "episode": "copper-gauge",
+      "checkpoint": "corrected",
+      "budget": 256,
+      "cache": "warm-stale",
+      "candidateIds": [
+        "copper-old",
+        "copper-note",
+        "copper-current"
+      ],
+      "fragments": [
+        {
+          "id": "copper-old",
+          "content": "The calibration offset is twelve ticks.",
+          "valid_to": null
+        },
+        {
+          "id": "copper-current",
+          "content": "The corrected calibration offset is seven ticks.",
+          "valid_to": null
+        },
+        {
+          "id": "copper-note",
+          "content": "The storage drawer is lined with felt.",
+          "valid_to": null
+        }
+      ],
+      "totalTokens": 23,
+      "contentTokens": 23,
+      "searchPath": "L1:3 → HotCache:3 → L2:0",
+      "language": "en",
+      "expectedCount": 1,
+      "relevantCount": 1,
+      "returnedCount": 3,
+      "recall": 1,
+      "precision": 0.3333333333333333,
+      "staleIds": [
+        "copper-old"
+      ],
+      "budgetViolation": false,
+      "tokenAccountingMismatch": false
+    },
+    {
+      "episode": "copper-gauge",
+      "checkpoint": "corrected",
+      "budget": 32,
+      "cache": "cold",
+      "candidateIds": [
+        "copper-old",
+        "copper-note",
+        "copper-current"
+      ],
+      "fragments": [
+        {
+          "id": "copper-current",
+          "content": "The corrected calibration offset is seven ticks.",
+          "valid_to": null
+        },
+        {
+          "id": "copper-note",
+          "content": "The storage drawer is lined with felt.",
+          "valid_to": null
+        }
+      ],
+      "totalTokens": 16,
+      "contentTokens": 16,
+      "searchPath": "L1:3 → L2:2",
+      "language": "en",
+      "expectedCount": 1,
+      "relevantCount": 1,
+      "returnedCount": 2,
+      "recall": 1,
+      "precision": 0.5,
+      "staleIds": [],
+      "budgetViolation": false,
+      "tokenAccountingMismatch": false
+    },
+    {
+      "episode": "copper-gauge",
+      "checkpoint": "corrected",
+      "budget": 32,
+      "cache": "warm-stale",
+      "candidateIds": [
+        "copper-old",
+        "copper-note",
+        "copper-current"
+      ],
+      "fragments": [
+        {
+          "id": "copper-old",
+          "content": "The calibration offset is twelve ticks.",
+          "valid_to": null
+        },
+        {
+          "id": "copper-current",
+          "content": "The corrected calibration offset is seven ticks.",
+          "valid_to": null
+        },
+        {
+          "id": "copper-note",
+          "content": "The storage drawer is lined with felt.",
+          "valid_to": null
+        }
+      ],
+      "totalTokens": 23,
+      "contentTokens": 23,
+      "searchPath": "L1:3 → HotCache:3 → L2:0",
+      "language": "en",
+      "expectedCount": 1,
+      "relevantCount": 1,
+      "returnedCount": 3,
+      "recall": 1,
+      "precision": 0.3333333333333333,
+      "staleIds": [
+        "copper-old"
+      ],
+      "budgetViolation": false,
+      "tokenAccountingMismatch": false
+    },
+    {
+      "episode": "copper-gauge",
+      "checkpoint": "corrected",
+      "budget": 8,
+      "cache": "cold",
+      "candidateIds": [
+        "copper-old",
+        "copper-note",
+        "copper-current"
+      ],
+      "fragments": [
+        {
+          "id": "copper-current",
+          "content": "The corrected calibration offset is seven ticks.",
+          "valid_to": null
+        }
+      ],
+      "totalTokens": 8,
+      "contentTokens": 8,
+      "searchPath": "L1:3 → L2:2",
+      "language": "en",
+      "expectedCount": 1,
+      "relevantCount": 1,
+      "returnedCount": 1,
+      "recall": 1,
+      "precision": 1,
+      "staleIds": [],
+      "budgetViolation": false,
+      "tokenAccountingMismatch": false
+    },
+    {
+      "episode": "copper-gauge",
+      "checkpoint": "corrected",
+      "budget": 8,
+      "cache": "warm-stale",
+      "candidateIds": [
+        "copper-old",
+        "copper-note",
+        "copper-current"
+      ],
+      "fragments": [
+        {
+          "id": "copper-old",
+          "content": "The calibration offset is twelve ticks.",
+          "valid_to": null
+        }
+      ],
+      "totalTokens": 7,
+      "contentTokens": 7,
+      "searchPath": "L1:3 → HotCache:3 → L2:0",
+      "language": "en",
+      "expectedCount": 1,
+      "relevantCount": 0,
+      "returnedCount": 1,
+      "recall": 0,
+      "precision": 0,
+      "staleIds": [
+        "copper-old"
+      ],
+      "budgetViolation": false,
+      "tokenAccountingMismatch": false
+    },
+    {
+      "episode": "copper-gauge",
+      "checkpoint": "initial",
+      "budget": 256,
+      "cache": "cold",
+      "candidateIds": [
+        "copper-old",
+        "copper-note"
+      ],
+      "fragments": [
+        {
+          "id": "copper-old",
+          "content": "The calibration offset is twelve ticks.",
+          "valid_to": null
+        },
+        {
+          "id": "copper-note",
+          "content": "The storage drawer is lined with felt.",
+          "valid_to": null
+        }
+      ],
+      "totalTokens": 15,
+      "contentTokens": 15,
+      "searchPath": "L1:2 → L2:2",
+      "language": "en",
+      "expectedCount": 1,
+      "relevantCount": 1,
+      "returnedCount": 2,
+      "recall": 1,
+      "precision": 0.5,
+      "staleIds": [],
+      "budgetViolation": false,
+      "tokenAccountingMismatch": false
+    },
+    {
+      "episode": "copper-gauge",
+      "checkpoint": "initial",
+      "budget": 256,
+      "cache": "warm-stale",
+      "candidateIds": [
+        "copper-old",
+        "copper-note"
+      ],
+      "fragments": [
+        {
+          "id": "copper-old",
+          "content": "The calibration offset is twelve ticks.",
+          "valid_to": null
+        },
+        {
+          "id": "copper-note",
+          "content": "The storage drawer is lined with felt.",
+          "valid_to": null
+        }
+      ],
+      "totalTokens": 15,
+      "contentTokens": 15,
+      "searchPath": "L1:2 → HotCache:2 → L2:0",
+      "language": "en",
+      "expectedCount": 1,
+      "relevantCount": 1,
+      "returnedCount": 2,
+      "recall": 1,
+      "precision": 0.5,
+      "staleIds": [],
+      "budgetViolation": false,
+      "tokenAccountingMismatch": false
+    },
+    {
+      "episode": "copper-gauge",
+      "checkpoint": "initial",
+      "budget": 32,
+      "cache": "cold",
+      "candidateIds": [
+        "copper-old",
+        "copper-note"
+      ],
+      "fragments": [
+        {
+          "id": "copper-old",
+          "content": "The calibration offset is twelve ticks.",
+          "valid_to": null
+        },
+        {
+          "id": "copper-note",
+          "content": "The storage drawer is lined with felt.",
+          "valid_to": null
+        }
+      ],
+      "totalTokens": 15,
+      "contentTokens": 15,
+      "searchPath": "L1:2 → L2:2",
+      "language": "en",
+      "expectedCount": 1,
+      "relevantCount": 1,
+      "returnedCount": 2,
+      "recall": 1,
+      "precision": 0.5,
+      "staleIds": [],
+      "budgetViolation": false,
+      "tokenAccountingMismatch": false
+    },
+    {
+      "episode": "copper-gauge",
+      "checkpoint": "initial",
+      "budget": 32,
+      "cache": "warm-stale",
+      "candidateIds": [
+        "copper-old",
+        "copper-note"
+      ],
+      "fragments": [
+        {
+          "id": "copper-old",
+          "content": "The calibration offset is twelve ticks.",
+          "valid_to": null
+        },
+        {
+          "id": "copper-note",
+          "content": "The storage drawer is lined with felt.",
+          "valid_to": null
+        }
+      ],
+      "totalTokens": 15,
+      "contentTokens": 15,
+      "searchPath": "L1:2 → HotCache:2 → L2:0",
+      "language": "en",
+      "expectedCount": 1,
+      "relevantCount": 1,
+      "returnedCount": 2,
+      "recall": 1,
+      "precision": 0.5,
+      "staleIds": [],
+      "budgetViolation": false,
+      "tokenAccountingMismatch": false
+    },
+    {
+      "episode": "copper-gauge",
+      "checkpoint": "initial",
+      "budget": 8,
+      "cache": "cold",
+      "candidateIds": [
+        "copper-old",
+        "copper-note"
+      ],
+      "fragments": [
+        {
+          "id": "copper-old",
+          "content": "The calibration offset is twelve ticks.",
+          "valid_to": null
+        }
+      ],
+      "totalTokens": 7,
+      "contentTokens": 7,
+      "searchPath": "L1:2 → L2:2",
+      "language": "en",
+      "expectedCount": 1,
+      "relevantCount": 1,
+      "returnedCount": 1,
+      "recall": 1,
+      "precision": 1,
+      "staleIds": [],
+      "budgetViolation": false,
+      "tokenAccountingMismatch": false
+    },
+    {
+      "episode": "copper-gauge",
+      "checkpoint": "initial",
+      "budget": 8,
+      "cache": "warm-stale",
+      "candidateIds": [
+        "copper-old",
+        "copper-note"
+      ],
+      "fragments": [
+        {
+          "id": "copper-old",
+          "content": "The calibration offset is twelve ticks.",
+          "valid_to": null
+        }
+      ],
+      "totalTokens": 7,
+      "contentTokens": 7,
+      "searchPath": "L1:2 → HotCache:2 → L2:0",
+      "language": "en",
+      "expectedCount": 1,
+      "relevantCount": 1,
+      "returnedCount": 1,
+      "recall": 1,
+      "precision": 1,
+      "staleIds": [],
+      "budgetViolation": false,
+      "tokenAccountingMismatch": false
+    },
+    {
+      "episode": "copper-gauge",
+      "checkpoint": "restored",
+      "budget": 256,
+      "cache": "cold",
+      "candidateIds": [
+        "copper-old",
+        "copper-note",
+        "copper-current",
+        "copper-restored"
+      ],
+      "fragments": [
+        {
+          "id": "copper-restored",
+          "content": "After inspection, the calibration offset is restored to nine ticks.",
+          "valid_to": null
+        },
+        {
+          "id": "copper-note",
+          "content": "The storage drawer is lined with felt.",
+          "valid_to": null
+        }
+      ],
+      "totalTokens": 20,
+      "contentTokens": 20,
+      "searchPath": "L1:4 → L2:2",
+      "language": "en",
+      "expectedCount": 1,
+      "relevantCount": 1,
+      "returnedCount": 2,
+      "recall": 1,
+      "precision": 0.5,
+      "staleIds": [],
+      "budgetViolation": false,
+      "tokenAccountingMismatch": false
+    },
+    {
+      "episode": "copper-gauge",
+      "checkpoint": "restored",
+      "budget": 256,
+      "cache": "warm-stale",
+      "candidateIds": [
+        "copper-old",
+        "copper-note",
+        "copper-current",
+        "copper-restored"
+      ],
+      "fragments": [
+        {
+          "id": "copper-old",
+          "content": "The calibration offset is twelve ticks.",
+          "valid_to": null
+        },
+        {
+          "id": "copper-current",
+          "content": "The corrected calibration offset is seven ticks.",
+          "valid_to": null
+        },
+        {
+          "id": "copper-restored",
+          "content": "After inspection, the calibration offset is restored to nine ticks.",
+          "valid_to": null
+        },
+        {
+          "id": "copper-note",
+          "content": "The storage drawer is lined with felt.",
+          "valid_to": null
+        }
+      ],
+      "totalTokens": 35,
+      "contentTokens": 35,
+      "searchPath": "L1:4 → HotCache:4 → L2:0",
+      "language": "en",
+      "expectedCount": 1,
+      "relevantCount": 1,
+      "returnedCount": 4,
+      "recall": 1,
+      "precision": 0.25,
+      "staleIds": [
+        "copper-old",
+        "copper-current"
+      ],
+      "budgetViolation": false,
+      "tokenAccountingMismatch": false
+    },
+    {
+      "episode": "copper-gauge",
+      "checkpoint": "restored",
+      "budget": 32,
+      "cache": "cold",
+      "candidateIds": [
+        "copper-old",
+        "copper-note",
+        "copper-current",
+        "copper-restored"
+      ],
+      "fragments": [
+        {
+          "id": "copper-restored",
+          "content": "After inspection, the calibration offset is restored to nine ticks.",
+          "valid_to": null
+        },
+        {
+          "id": "copper-note",
+          "content": "The storage drawer is lined with felt.",
+          "valid_to": null
+        }
+      ],
+      "totalTokens": 20,
+      "contentTokens": 20,
+      "searchPath": "L1:4 → L2:2",
+      "language": "en",
+      "expectedCount": 1,
+      "relevantCount": 1,
+      "returnedCount": 2,
+      "recall": 1,
+      "precision": 0.5,
+      "staleIds": [],
+      "budgetViolation": false,
+      "tokenAccountingMismatch": false
+    },
+    {
+      "episode": "copper-gauge",
+      "checkpoint": "restored",
+      "budget": 32,
+      "cache": "warm-stale",
+      "candidateIds": [
+        "copper-old",
+        "copper-note",
+        "copper-current",
+        "copper-restored"
+      ],
+      "fragments": [
+        {
+          "id": "copper-old",
+          "content": "The calibration offset is twelve ticks.",
+          "valid_to": null
+        },
+        {
+          "id": "copper-current",
+          "content": "The corrected calibration offset is seven ticks.",
+          "valid_to": null
+        },
+        {
+          "id": "copper-restored",
+          "content": "After inspection, the calibration offset is restored to nine ticks.",
+          "valid_to": null
+        }
+      ],
+      "totalTokens": 27,
+      "contentTokens": 27,
+      "searchPath": "L1:4 → HotCache:4 → L2:0",
+      "language": "en",
+      "expectedCount": 1,
+      "relevantCount": 1,
+      "returnedCount": 3,
+      "recall": 1,
+      "precision": 0.3333333333333333,
+      "staleIds": [
+        "copper-old",
+        "copper-current"
+      ],
+      "budgetViolation": false,
+      "tokenAccountingMismatch": false
+    },
+    {
+      "episode": "copper-gauge",
+      "checkpoint": "restored",
+      "budget": 8,
+      "cache": "cold",
+      "candidateIds": [
+        "copper-old",
+        "copper-note",
+        "copper-current",
+        "copper-restored"
+      ],
+      "fragments": [],
+      "totalTokens": 0,
+      "contentTokens": 0,
+      "searchPath": "L1:4 → L2:2",
+      "language": "en",
+      "expectedCount": 1,
+      "relevantCount": 0,
+      "returnedCount": 0,
+      "recall": 0,
+      "precision": null,
+      "staleIds": [],
+      "budgetViolation": false,
+      "tokenAccountingMismatch": false
+    },
+    {
+      "episode": "copper-gauge",
+      "checkpoint": "restored",
+      "budget": 8,
+      "cache": "warm-stale",
+      "candidateIds": [
+        "copper-old",
+        "copper-note",
+        "copper-current",
+        "copper-restored"
+      ],
+      "fragments": [
+        {
+          "id": "copper-old",
+          "content": "The calibration offset is twelve ticks.",
+          "valid_to": null
+        }
+      ],
+      "totalTokens": 7,
+      "contentTokens": 7,
+      "searchPath": "L1:4 → HotCache:4 → L2:0",
+      "language": "en",
+      "expectedCount": 1,
+      "relevantCount": 0,
+      "returnedCount": 1,
+      "recall": 0,
+      "precision": 0,
+      "staleIds": [
+        "copper-old"
+      ],
+      "budgetViolation": false,
+      "tokenAccountingMismatch": false
+    },
+    {
+      "episode": "copper-gauge",
+      "checkpoint": "retracted",
+      "budget": 256,
+      "cache": "cold",
+      "candidateIds": [
+        "copper-old",
+        "copper-note",
+        "copper-current"
+      ],
+      "fragments": [
+        {
+          "id": "copper-note",
+          "content": "The storage drawer is lined with felt.",
+          "valid_to": null
+        }
+      ],
+      "totalTokens": 8,
+      "contentTokens": 8,
+      "searchPath": "L1:3 → L2:1",
+      "language": "en",
+      "expectedCount": 0,
+      "relevantCount": 0,
+      "returnedCount": 1,
+      "recall": null,
+      "precision": 0,
+      "staleIds": [],
+      "budgetViolation": false,
+      "tokenAccountingMismatch": false
+    },
+    {
+      "episode": "copper-gauge",
+      "checkpoint": "retracted",
+      "budget": 256,
+      "cache": "warm-stale",
+      "candidateIds": [
+        "copper-old",
+        "copper-note",
+        "copper-current"
+      ],
+      "fragments": [
+        {
+          "id": "copper-old",
+          "content": "The calibration offset is twelve ticks.",
+          "valid_to": null
+        },
+        {
+          "id": "copper-current",
+          "content": "The corrected calibration offset is seven ticks.",
+          "valid_to": null
+        },
+        {
+          "id": "copper-note",
+          "content": "The storage drawer is lined with felt.",
+          "valid_to": null
+        }
+      ],
+      "totalTokens": 23,
+      "contentTokens": 23,
+      "searchPath": "L1:3 → HotCache:3 → L2:0",
+      "language": "en",
+      "expectedCount": 0,
+      "relevantCount": 0,
+      "returnedCount": 3,
+      "recall": null,
+      "precision": 0,
+      "staleIds": [
+        "copper-old",
+        "copper-current"
+      ],
+      "budgetViolation": false,
+      "tokenAccountingMismatch": false
+    },
+    {
+      "episode": "copper-gauge",
+      "checkpoint": "retracted",
+      "budget": 32,
+      "cache": "cold",
+      "candidateIds": [
+        "copper-old",
+        "copper-note",
+        "copper-current"
+      ],
+      "fragments": [
+        {
+          "id": "copper-note",
+          "content": "The storage drawer is lined with felt.",
+          "valid_to": null
+        }
+      ],
+      "totalTokens": 8,
+      "contentTokens": 8,
+      "searchPath": "L1:3 → L2:1",
+      "language": "en",
+      "expectedCount": 0,
+      "relevantCount": 0,
+      "returnedCount": 1,
+      "recall": null,
+      "precision": 0,
+      "staleIds": [],
+      "budgetViolation": false,
+      "tokenAccountingMismatch": false
+    },
+    {
+      "episode": "copper-gauge",
+      "checkpoint": "retracted",
+      "budget": 32,
+      "cache": "warm-stale",
+      "candidateIds": [
+        "copper-old",
+        "copper-note",
+        "copper-current"
+      ],
+      "fragments": [
+        {
+          "id": "copper-old",
+          "content": "The calibration offset is twelve ticks.",
+          "valid_to": null
+        },
+        {
+          "id": "copper-current",
+          "content": "The corrected calibration offset is seven ticks.",
+          "valid_to": null
+        },
+        {
+          "id": "copper-note",
+          "content": "The storage drawer is lined with felt.",
+          "valid_to": null
+        }
+      ],
+      "totalTokens": 23,
+      "contentTokens": 23,
+      "searchPath": "L1:3 → HotCache:3 → L2:0",
+      "language": "en",
+      "expectedCount": 0,
+      "relevantCount": 0,
+      "returnedCount": 3,
+      "recall": null,
+      "precision": 0,
+      "staleIds": [
+        "copper-old",
+        "copper-current"
+      ],
+      "budgetViolation": false,
+      "tokenAccountingMismatch": false
+    },
+    {
+      "episode": "copper-gauge",
+      "checkpoint": "retracted",
+      "budget": 8,
+      "cache": "cold",
+      "candidateIds": [
+        "copper-old",
+        "copper-note",
+        "copper-current"
+      ],
+      "fragments": [
+        {
+          "id": "copper-note",
+          "content": "The storage drawer is lined with felt.",
+          "valid_to": null
+        }
+      ],
+      "totalTokens": 8,
+      "contentTokens": 8,
+      "searchPath": "L1:3 → L2:1",
+      "language": "en",
+      "expectedCount": 0,
+      "relevantCount": 0,
+      "returnedCount": 1,
+      "recall": null,
+      "precision": 0,
+      "staleIds": [],
+      "budgetViolation": false,
+      "tokenAccountingMismatch": false
+    },
+    {
+      "episode": "copper-gauge",
+      "checkpoint": "retracted",
+      "budget": 8,
+      "cache": "warm-stale",
+      "candidateIds": [
+        "copper-old",
+        "copper-note",
+        "copper-current"
+      ],
+      "fragments": [
+        {
+          "id": "copper-old",
+          "content": "The calibration offset is twelve ticks.",
+          "valid_to": null
+        }
+      ],
+      "totalTokens": 7,
+      "contentTokens": 7,
+      "searchPath": "L1:3 → HotCache:3 → L2:0",
+      "language": "en",
+      "expectedCount": 0,
+      "relevantCount": 0,
+      "returnedCount": 1,
+      "recall": null,
+      "precision": 0,
+      "staleIds": [
+        "copper-old"
+      ],
+      "budgetViolation": false,
+      "tokenAccountingMismatch": false
+    },
+    {
+      "episode": "pendulum-case",
+      "checkpoint": "amended",
+      "budget": 256,
+      "cache": "cold",
+      "candidateIds": [
+        "pendulum-old",
+        "pendulum-note",
+        "pendulum-current"
+      ],
+      "fragments": [
+        {
+          "id": "pendulum-current",
+          "content": "訂正後の振り子の基準周期は四秒です。ただし台座を水平にして外部の振動が止まったことを確認してから使用してください。条件のない以前の説明は撤回します。",
+          "valid_to": null
+        },
+        {
+          "id": "pendulum-note",
+          "content": "保管棚のラベルは青色です。",
+          "valid_to": null
+        }
+      ],
+      "totalTokens": 84,
+      "contentTokens": 84,
+      "searchPath": "L1:3 → L2:2",
+      "language": "ja",
+      "expectedCount": 1,
+      "relevantCount": 1,
+      "returnedCount": 2,
+      "recall": 1,
+      "precision": 0.5,
+      "staleIds": [],
+      "budgetViolation": false,
+      "tokenAccountingMismatch": false
+    },
+    {
+      "episode": "pendulum-case",
+      "checkpoint": "amended",
+      "budget": 256,
+      "cache": "warm-stale",
+      "candidateIds": [
+        "pendulum-old",
+        "pendulum-note",
+        "pendulum-current"
+      ],
+      "fragments": [
+        {
+          "id": "pendulum-old",
+          "content": "振り子の基準周期は三秒です。",
+          "valid_to": null
+        },
+        {
+          "id": "pendulum-current",
+          "content": "訂正後の振り子の基準周期は四秒です。",
+          "valid_to": null
+        },
+        {
+          "id": "pendulum-note",
+          "content": "保管棚のラベルは青色です。",
+          "valid_to": null
+        }
+      ],
+      "totalTokens": 48,
+      "contentTokens": 48,
+      "searchPath": "L1:3 → HotCache:3 → L2:0",
+      "language": "ja",
+      "expectedCount": 1,
+      "relevantCount": 0,
+      "returnedCount": 3,
+      "recall": 0,
+      "precision": 0,
+      "staleIds": [
+        "pendulum-old",
+        "pendulum-current"
+      ],
+      "budgetViolation": false,
+      "tokenAccountingMismatch": false
+    },
+    {
+      "episode": "pendulum-case",
+      "checkpoint": "amended",
+      "budget": 32,
+      "cache": "cold",
+      "candidateIds": [
+        "pendulum-old",
+        "pendulum-note",
+        "pendulum-current"
+      ],
+      "fragments": [],
+      "totalTokens": 0,
+      "contentTokens": 0,
+      "searchPath": "L1:3 → L2:2",
+      "language": "ja",
+      "expectedCount": 1,
+      "relevantCount": 0,
+      "returnedCount": 0,
+      "recall": 0,
+      "precision": null,
+      "staleIds": [],
+      "budgetViolation": false,
+      "tokenAccountingMismatch": false
+    },
+    {
+      "episode": "pendulum-case",
+      "checkpoint": "amended",
+      "budget": 32,
+      "cache": "warm-stale",
+      "candidateIds": [
+        "pendulum-old",
+        "pendulum-note",
+        "pendulum-current"
+      ],
+      "fragments": [
+        {
+          "id": "pendulum-old",
+          "content": "振り子の基準周期は三秒です。",
+          "valid_to": null
+        }
+      ],
+      "totalTokens": 14,
+      "contentTokens": 14,
+      "searchPath": "L1:3 → HotCache:3 → L2:0",
+      "language": "ja",
+      "expectedCount": 1,
+      "relevantCount": 0,
+      "returnedCount": 1,
+      "recall": 0,
+      "precision": 0,
+      "staleIds": [
+        "pendulum-old"
+      ],
+      "budgetViolation": false,
+      "tokenAccountingMismatch": false
+    },
+    {
+      "episode": "pendulum-case",
+      "checkpoint": "amended",
+      "budget": 8,
+      "cache": "cold",
+      "candidateIds": [
+        "pendulum-old",
+        "pendulum-note",
+        "pendulum-current"
+      ],
+      "fragments": [],
+      "totalTokens": 0,
+      "contentTokens": 0,
+      "searchPath": "L1:3 → L2:2",
+      "language": "ja",
+      "expectedCount": 1,
+      "relevantCount": 0,
+      "returnedCount": 0,
+      "recall": 0,
+      "precision": null,
+      "staleIds": [],
+      "budgetViolation": false,
+      "tokenAccountingMismatch": false
+    },
+    {
+      "episode": "pendulum-case",
+      "checkpoint": "amended",
+      "budget": 8,
+      "cache": "warm-stale",
+      "candidateIds": [
+        "pendulum-old",
+        "pendulum-note",
+        "pendulum-current"
+      ],
+      "fragments": [],
+      "totalTokens": 0,
+      "contentTokens": 0,
+      "searchPath": "L1:3 → HotCache:3 → L2:0",
+      "language": "ja",
+      "expectedCount": 1,
+      "relevantCount": 0,
+      "returnedCount": 0,
+      "recall": 0,
+      "precision": null,
+      "staleIds": [],
+      "budgetViolation": false,
+      "tokenAccountingMismatch": false
+    },
+    {
+      "episode": "pendulum-case",
+      "checkpoint": "corrected",
+      "budget": 256,
+      "cache": "cold",
+      "candidateIds": [
+        "pendulum-old",
+        "pendulum-note",
+        "pendulum-current"
+      ],
+      "fragments": [
+        {
+          "id": "pendulum-current",
+          "content": "訂正後の振り子の基準周期は四秒です。",
+          "valid_to": null
+        },
+        {
+          "id": "pendulum-note",
+          "content": "保管棚のラベルは青色です。",
+          "valid_to": null
+        }
+      ],
+      "totalTokens": 34,
+      "contentTokens": 34,
+      "searchPath": "L1:3 → L2:2",
+      "language": "ja",
+      "expectedCount": 1,
+      "relevantCount": 1,
+      "returnedCount": 2,
+      "recall": 1,
+      "precision": 0.5,
+      "staleIds": [],
+      "budgetViolation": false,
+      "tokenAccountingMismatch": false
+    },
+    {
+      "episode": "pendulum-case",
+      "checkpoint": "corrected",
+      "budget": 256,
+      "cache": "warm-stale",
+      "candidateIds": [
+        "pendulum-old",
+        "pendulum-note",
+        "pendulum-current"
+      ],
+      "fragments": [
+        {
+          "id": "pendulum-old",
+          "content": "振り子の基準周期は三秒です。",
+          "valid_to": null
+        },
+        {
+          "id": "pendulum-current",
+          "content": "訂正後の振り子の基準周期は四秒です。",
+          "valid_to": null
+        },
+        {
+          "id": "pendulum-note",
+          "content": "保管棚のラベルは青色です。",
+          "valid_to": null
+        }
+      ],
+      "totalTokens": 48,
+      "contentTokens": 48,
+      "searchPath": "L1:3 → HotCache:3 → L2:0",
+      "language": "ja",
+      "expectedCount": 1,
+      "relevantCount": 1,
+      "returnedCount": 3,
+      "recall": 1,
+      "precision": 0.3333333333333333,
+      "staleIds": [
+        "pendulum-old"
+      ],
+      "budgetViolation": false,
+      "tokenAccountingMismatch": false
+    },
+    {
+      "episode": "pendulum-case",
+      "checkpoint": "corrected",
+      "budget": 32,
+      "cache": "cold",
+      "candidateIds": [
+        "pendulum-old",
+        "pendulum-note",
+        "pendulum-current"
+      ],
+      "fragments": [
+        {
+          "id": "pendulum-current",
+          "content": "訂正後の振り子の基準周期は四秒です。",
+          "valid_to": null
+        }
+      ],
+      "totalTokens": 19,
+      "contentTokens": 19,
+      "searchPath": "L1:3 → L2:2",
+      "language": "ja",
+      "expectedCount": 1,
+      "relevantCount": 1,
+      "returnedCount": 1,
+      "recall": 1,
+      "precision": 1,
+      "staleIds": [],
+      "budgetViolation": false,
+      "tokenAccountingMismatch": false
+    },
+    {
+      "episode": "pendulum-case",
+      "checkpoint": "corrected",
+      "budget": 32,
+      "cache": "warm-stale",
+      "candidateIds": [
+        "pendulum-old",
+        "pendulum-note",
+        "pendulum-current"
+      ],
+      "fragments": [
+        {
+          "id": "pendulum-old",
+          "content": "振り子の基準周期は三秒です。",
+          "valid_to": null
+        }
+      ],
+      "totalTokens": 14,
+      "contentTokens": 14,
+      "searchPath": "L1:3 → HotCache:3 → L2:0",
+      "language": "ja",
+      "expectedCount": 1,
+      "relevantCount": 0,
+      "returnedCount": 1,
+      "recall": 0,
+      "precision": 0,
+      "staleIds": [
+        "pendulum-old"
+      ],
+      "budgetViolation": false,
+      "tokenAccountingMismatch": false
+    },
+    {
+      "episode": "pendulum-case",
+      "checkpoint": "corrected",
+      "budget": 8,
+      "cache": "cold",
+      "candidateIds": [
+        "pendulum-old",
+        "pendulum-note",
+        "pendulum-current"
+      ],
+      "fragments": [],
+      "totalTokens": 0,
+      "contentTokens": 0,
+      "searchPath": "L1:3 → L2:2",
+      "language": "ja",
+      "expectedCount": 1,
+      "relevantCount": 0,
+      "returnedCount": 0,
+      "recall": 0,
+      "precision": null,
+      "staleIds": [],
+      "budgetViolation": false,
+      "tokenAccountingMismatch": false
+    },
+    {
+      "episode": "pendulum-case",
+      "checkpoint": "corrected",
+      "budget": 8,
+      "cache": "warm-stale",
+      "candidateIds": [
+        "pendulum-old",
+        "pendulum-note",
+        "pendulum-current"
+      ],
+      "fragments": [],
+      "totalTokens": 0,
+      "contentTokens": 0,
+      "searchPath": "L1:3 → HotCache:3 → L2:0",
+      "language": "ja",
+      "expectedCount": 1,
+      "relevantCount": 0,
+      "returnedCount": 0,
+      "recall": 0,
+      "precision": null,
+      "staleIds": [],
+      "budgetViolation": false,
+      "tokenAccountingMismatch": false
+    },
+    {
+      "episode": "pendulum-case",
+      "checkpoint": "initial",
+      "budget": 256,
+      "cache": "cold",
+      "candidateIds": [
+        "pendulum-old",
+        "pendulum-note"
+      ],
+      "fragments": [
+        {
+          "id": "pendulum-old",
+          "content": "振り子の基準周期は三秒です。",
+          "valid_to": null
+        },
+        {
+          "id": "pendulum-note",
+          "content": "保管棚のラベルは青色です。",
+          "valid_to": null
+        }
+      ],
+      "totalTokens": 29,
+      "contentTokens": 29,
+      "searchPath": "L1:2 → L2:2",
+      "language": "ja",
+      "expectedCount": 1,
+      "relevantCount": 1,
+      "returnedCount": 2,
+      "recall": 1,
+      "precision": 0.5,
+      "staleIds": [],
+      "budgetViolation": false,
+      "tokenAccountingMismatch": false
+    },
+    {
+      "episode": "pendulum-case",
+      "checkpoint": "initial",
+      "budget": 256,
+      "cache": "warm-stale",
+      "candidateIds": [
+        "pendulum-old",
+        "pendulum-note"
+      ],
+      "fragments": [
+        {
+          "id": "pendulum-old",
+          "content": "振り子の基準周期は三秒です。",
+          "valid_to": null
+        },
+        {
+          "id": "pendulum-note",
+          "content": "保管棚のラベルは青色です。",
+          "valid_to": null
+        }
+      ],
+      "totalTokens": 29,
+      "contentTokens": 29,
+      "searchPath": "L1:2 → HotCache:2 → L2:0",
+      "language": "ja",
+      "expectedCount": 1,
+      "relevantCount": 1,
+      "returnedCount": 2,
+      "recall": 1,
+      "precision": 0.5,
+      "staleIds": [],
+      "budgetViolation": false,
+      "tokenAccountingMismatch": false
+    },
+    {
+      "episode": "pendulum-case",
+      "checkpoint": "initial",
+      "budget": 32,
+      "cache": "cold",
+      "candidateIds": [
+        "pendulum-old",
+        "pendulum-note"
+      ],
+      "fragments": [
+        {
+          "id": "pendulum-old",
+          "content": "振り子の基準周期は三秒です。",
+          "valid_to": null
+        },
+        {
+          "id": "pendulum-note",
+          "content": "保管棚のラベルは青色です。",
+          "valid_to": null
+        }
+      ],
+      "totalTokens": 29,
+      "contentTokens": 29,
+      "searchPath": "L1:2 → L2:2",
+      "language": "ja",
+      "expectedCount": 1,
+      "relevantCount": 1,
+      "returnedCount": 2,
+      "recall": 1,
+      "precision": 0.5,
+      "staleIds": [],
+      "budgetViolation": false,
+      "tokenAccountingMismatch": false
+    },
+    {
+      "episode": "pendulum-case",
+      "checkpoint": "initial",
+      "budget": 32,
+      "cache": "warm-stale",
+      "candidateIds": [
+        "pendulum-old",
+        "pendulum-note"
+      ],
+      "fragments": [
+        {
+          "id": "pendulum-old",
+          "content": "振り子の基準周期は三秒です。",
+          "valid_to": null
+        },
+        {
+          "id": "pendulum-note",
+          "content": "保管棚のラベルは青色です。",
+          "valid_to": null
+        }
+      ],
+      "totalTokens": 29,
+      "contentTokens": 29,
+      "searchPath": "L1:2 → HotCache:2 → L2:0",
+      "language": "ja",
+      "expectedCount": 1,
+      "relevantCount": 1,
+      "returnedCount": 2,
+      "recall": 1,
+      "precision": 0.5,
+      "staleIds": [],
+      "budgetViolation": false,
+      "tokenAccountingMismatch": false
+    },
+    {
+      "episode": "pendulum-case",
+      "checkpoint": "initial",
+      "budget": 8,
+      "cache": "cold",
+      "candidateIds": [
+        "pendulum-old",
+        "pendulum-note"
+      ],
+      "fragments": [],
+      "totalTokens": 0,
+      "contentTokens": 0,
+      "searchPath": "L1:2 → L2:2",
+      "language": "ja",
+      "expectedCount": 1,
+      "relevantCount": 0,
+      "returnedCount": 0,
+      "recall": 0,
+      "precision": null,
+      "staleIds": [],
+      "budgetViolation": false,
+      "tokenAccountingMismatch": false
+    },
+    {
+      "episode": "pendulum-case",
+      "checkpoint": "initial",
+      "budget": 8,
+      "cache": "warm-stale",
+      "candidateIds": [
+        "pendulum-old",
+        "pendulum-note"
+      ],
+      "fragments": [],
+      "totalTokens": 0,
+      "contentTokens": 0,
+      "searchPath": "L1:2 → HotCache:2 → L2:0",
+      "language": "ja",
+      "expectedCount": 1,
+      "relevantCount": 0,
+      "returnedCount": 0,
+      "recall": 0,
+      "precision": null,
+      "staleIds": [],
+      "budgetViolation": false,
+      "tokenAccountingMismatch": false
+    },
+    {
+      "episode": "pendulum-case",
+      "checkpoint": "restored",
+      "budget": 256,
+      "cache": "cold",
+      "candidateIds": [
+        "pendulum-old",
+        "pendulum-note",
+        "pendulum-current",
+        "pendulum-restored"
+      ],
+      "fragments": [
+        {
+          "id": "pendulum-restored",
+          "content": "再点検により振り子の基準周期は五秒に復元されました。",
+          "valid_to": null
+        },
+        {
+          "id": "pendulum-note",
+          "content": "保管棚のラベルは青色です。",
+          "valid_to": null
+        }
+      ],
+      "totalTokens": 42,
+      "contentTokens": 42,
+      "searchPath": "L1:4 → L2:2",
+      "language": "ja",
+      "expectedCount": 1,
+      "relevantCount": 1,
+      "returnedCount": 2,
+      "recall": 1,
+      "precision": 0.5,
+      "staleIds": [],
+      "budgetViolation": false,
+      "tokenAccountingMismatch": false
+    },
+    {
+      "episode": "pendulum-case",
+      "checkpoint": "restored",
+      "budget": 256,
+      "cache": "warm-stale",
+      "candidateIds": [
+        "pendulum-old",
+        "pendulum-note",
+        "pendulum-current",
+        "pendulum-restored"
+      ],
+      "fragments": [
+        {
+          "id": "pendulum-old",
+          "content": "振り子の基準周期は三秒です。",
+          "valid_to": null
+        },
+        {
+          "id": "pendulum-current",
+          "content": "訂正後の振り子の基準周期は四秒です。",
+          "valid_to": null
+        },
+        {
+          "id": "pendulum-restored",
+          "content": "再点検により振り子の基準周期は五秒に復元されました。",
+          "valid_to": null
+        },
+        {
+          "id": "pendulum-note",
+          "content": "保管棚のラベルは青色です。",
+          "valid_to": null
+        }
+      ],
+      "totalTokens": 75,
+      "contentTokens": 75,
+      "searchPath": "L1:4 → HotCache:4 → L2:0",
+      "language": "ja",
+      "expectedCount": 1,
+      "relevantCount": 1,
+      "returnedCount": 4,
+      "recall": 1,
+      "precision": 0.25,
+      "staleIds": [
+        "pendulum-old",
+        "pendulum-current"
+      ],
+      "budgetViolation": false,
+      "tokenAccountingMismatch": false
+    },
+    {
+      "episode": "pendulum-case",
+      "checkpoint": "restored",
+      "budget": 32,
+      "cache": "cold",
+      "candidateIds": [
+        "pendulum-old",
+        "pendulum-note",
+        "pendulum-current",
+        "pendulum-restored"
+      ],
+      "fragments": [
+        {
+          "id": "pendulum-restored",
+          "content": "再点検により振り子の基準周期は五秒に復元されました。",
+          "valid_to": null
+        }
+      ],
+      "totalTokens": 27,
+      "contentTokens": 27,
+      "searchPath": "L1:4 → L2:2",
+      "language": "ja",
+      "expectedCount": 1,
+      "relevantCount": 1,
+      "returnedCount": 1,
+      "recall": 1,
+      "precision": 1,
+      "staleIds": [],
+      "budgetViolation": false,
+      "tokenAccountingMismatch": false
+    },
+    {
+      "episode": "pendulum-case",
+      "checkpoint": "restored",
+      "budget": 32,
+      "cache": "warm-stale",
+      "candidateIds": [
+        "pendulum-old",
+        "pendulum-note",
+        "pendulum-current",
+        "pendulum-restored"
+      ],
+      "fragments": [
+        {
+          "id": "pendulum-old",
+          "content": "振り子の基準周期は三秒です。",
+          "valid_to": null
+        }
+      ],
+      "totalTokens": 14,
+      "contentTokens": 14,
+      "searchPath": "L1:4 → HotCache:4 → L2:0",
+      "language": "ja",
+      "expectedCount": 1,
+      "relevantCount": 0,
+      "returnedCount": 1,
+      "recall": 0,
+      "precision": 0,
+      "staleIds": [
+        "pendulum-old"
+      ],
+      "budgetViolation": false,
+      "tokenAccountingMismatch": false
+    },
+    {
+      "episode": "pendulum-case",
+      "checkpoint": "restored",
+      "budget": 8,
+      "cache": "cold",
+      "candidateIds": [
+        "pendulum-old",
+        "pendulum-note",
+        "pendulum-current",
+        "pendulum-restored"
+      ],
+      "fragments": [],
+      "totalTokens": 0,
+      "contentTokens": 0,
+      "searchPath": "L1:4 → L2:2",
+      "language": "ja",
+      "expectedCount": 1,
+      "relevantCount": 0,
+      "returnedCount": 0,
+      "recall": 0,
+      "precision": null,
+      "staleIds": [],
+      "budgetViolation": false,
+      "tokenAccountingMismatch": false
+    },
+    {
+      "episode": "pendulum-case",
+      "checkpoint": "restored",
+      "budget": 8,
+      "cache": "warm-stale",
+      "candidateIds": [
+        "pendulum-old",
+        "pendulum-note",
+        "pendulum-current",
+        "pendulum-restored"
+      ],
+      "fragments": [],
+      "totalTokens": 0,
+      "contentTokens": 0,
+      "searchPath": "L1:4 → HotCache:4 → L2:0",
+      "language": "ja",
+      "expectedCount": 1,
+      "relevantCount": 0,
+      "returnedCount": 0,
+      "recall": 0,
+      "precision": null,
+      "staleIds": [],
+      "budgetViolation": false,
+      "tokenAccountingMismatch": false
+    },
+    {
+      "episode": "pendulum-case",
+      "checkpoint": "retracted",
+      "budget": 256,
+      "cache": "cold",
+      "candidateIds": [
+        "pendulum-old",
+        "pendulum-note",
+        "pendulum-current"
+      ],
+      "fragments": [
+        {
+          "id": "pendulum-note",
+          "content": "保管棚のラベルは青色です。",
+          "valid_to": null
+        }
+      ],
+      "totalTokens": 15,
+      "contentTokens": 15,
+      "searchPath": "L1:3 → L2:1",
+      "language": "ja",
+      "expectedCount": 0,
+      "relevantCount": 0,
+      "returnedCount": 1,
+      "recall": null,
+      "precision": 0,
+      "staleIds": [],
+      "budgetViolation": false,
+      "tokenAccountingMismatch": false
+    },
+    {
+      "episode": "pendulum-case",
+      "checkpoint": "retracted",
+      "budget": 256,
+      "cache": "warm-stale",
+      "candidateIds": [
+        "pendulum-old",
+        "pendulum-note",
+        "pendulum-current"
+      ],
+      "fragments": [
+        {
+          "id": "pendulum-old",
+          "content": "振り子の基準周期は三秒です。",
+          "valid_to": null
+        },
+        {
+          "id": "pendulum-current",
+          "content": "訂正後の振り子の基準周期は四秒です。",
+          "valid_to": null
+        },
+        {
+          "id": "pendulum-note",
+          "content": "保管棚のラベルは青色です。",
+          "valid_to": null
+        }
+      ],
+      "totalTokens": 48,
+      "contentTokens": 48,
+      "searchPath": "L1:3 → HotCache:3 → L2:0",
+      "language": "ja",
+      "expectedCount": 0,
+      "relevantCount": 0,
+      "returnedCount": 3,
+      "recall": null,
+      "precision": 0,
+      "staleIds": [
+        "pendulum-old",
+        "pendulum-current"
+      ],
+      "budgetViolation": false,
+      "tokenAccountingMismatch": false
+    },
+    {
+      "episode": "pendulum-case",
+      "checkpoint": "retracted",
+      "budget": 32,
+      "cache": "cold",
+      "candidateIds": [
+        "pendulum-old",
+        "pendulum-note",
+        "pendulum-current"
+      ],
+      "fragments": [
+        {
+          "id": "pendulum-note",
+          "content": "保管棚のラベルは青色です。",
+          "valid_to": null
+        }
+      ],
+      "totalTokens": 15,
+      "contentTokens": 15,
+      "searchPath": "L1:3 → L2:1",
+      "language": "ja",
+      "expectedCount": 0,
+      "relevantCount": 0,
+      "returnedCount": 1,
+      "recall": null,
+      "precision": 0,
+      "staleIds": [],
+      "budgetViolation": false,
+      "tokenAccountingMismatch": false
+    },
+    {
+      "episode": "pendulum-case",
+      "checkpoint": "retracted",
+      "budget": 32,
+      "cache": "warm-stale",
+      "candidateIds": [
+        "pendulum-old",
+        "pendulum-note",
+        "pendulum-current"
+      ],
+      "fragments": [
+        {
+          "id": "pendulum-old",
+          "content": "振り子の基準周期は三秒です。",
+          "valid_to": null
+        }
+      ],
+      "totalTokens": 14,
+      "contentTokens": 14,
+      "searchPath": "L1:3 → HotCache:3 → L2:0",
+      "language": "ja",
+      "expectedCount": 0,
+      "relevantCount": 0,
+      "returnedCount": 1,
+      "recall": null,
+      "precision": 0,
+      "staleIds": [
+        "pendulum-old"
+      ],
+      "budgetViolation": false,
+      "tokenAccountingMismatch": false
+    },
+    {
+      "episode": "pendulum-case",
+      "checkpoint": "retracted",
+      "budget": 8,
+      "cache": "cold",
+      "candidateIds": [
+        "pendulum-old",
+        "pendulum-note",
+        "pendulum-current"
+      ],
+      "fragments": [],
+      "totalTokens": 0,
+      "contentTokens": 0,
+      "searchPath": "L1:3 → L2:1",
+      "language": "ja",
+      "expectedCount": 0,
+      "relevantCount": 0,
+      "returnedCount": 0,
+      "recall": null,
+      "precision": null,
+      "staleIds": [],
+      "budgetViolation": false,
+      "tokenAccountingMismatch": false
+    },
+    {
+      "episode": "pendulum-case",
+      "checkpoint": "retracted",
+      "budget": 8,
+      "cache": "warm-stale",
+      "candidateIds": [
+        "pendulum-old",
+        "pendulum-note",
+        "pendulum-current"
+      ],
+      "fragments": [],
+      "totalTokens": 0,
+      "contentTokens": 0,
+      "searchPath": "L1:3 → HotCache:3 → L2:0",
+      "language": "ja",
+      "expectedCount": 0,
+      "relevantCount": 0,
+      "returnedCount": 0,
+      "recall": null,
+      "precision": null,
+      "staleIds": [],
+      "budgetViolation": false,
+      "tokenAccountingMismatch": false
+    },
+    {
+      "episode": "prism-stand",
+      "checkpoint": "amended",
+      "budget": 256,
+      "cache": "cold",
+      "candidateIds": [
+        "prism-old",
+        "prism-note",
+        "prism-current"
+      ],
+      "fragments": [
+        {
+          "id": "prism-current",
+          "content": "수정된 프리즘 받침대의 기준 각도는 십칠 도입니다. 다만 수평 조절을 마치고 진동이 완전히 멈춘 뒤에만 이 값을 사용하며 이전의 무조건적인 안내는 취소합니다.",
+          "valid_to": null
+        },
+        {
+          "id": "prism-note",
+          "content": "보관 상자 안에는 회색 천이 있습니다.",
+          "valid_to": null
+        }
+      ],
+      "totalTokens": 99,
+      "contentTokens": 99,
+      "searchPath": "L1:3 → L2:2",
+      "language": "ko",
+      "expectedCount": 1,
+      "relevantCount": 1,
+      "returnedCount": 2,
+      "recall": 1,
+      "precision": 0.5,
+      "staleIds": [],
+      "budgetViolation": false,
+      "tokenAccountingMismatch": false
+    },
+    {
+      "episode": "prism-stand",
+      "checkpoint": "amended",
+      "budget": 256,
+      "cache": "warm-stale",
+      "candidateIds": [
+        "prism-old",
+        "prism-note",
+        "prism-current"
+      ],
+      "fragments": [
+        {
+          "id": "prism-old",
+          "content": "프리즘 받침대의 기준 각도는 십오 도입니다.",
+          "valid_to": null
+        },
+        {
+          "id": "prism-current",
+          "content": "수정된 프리즘 받침대의 기준 각도는 십칠 도입니다.",
+          "valid_to": null
+        },
+        {
+          "id": "prism-note",
+          "content": "보관 상자 안에는 회색 천이 있습니다.",
+          "valid_to": null
+        }
+      ],
+      "totalTokens": 67,
+      "contentTokens": 67,
+      "searchPath": "L1:3 → HotCache:3 → L2:0",
+      "language": "ko",
+      "expectedCount": 1,
+      "relevantCount": 0,
+      "returnedCount": 3,
+      "recall": 0,
+      "precision": 0,
+      "staleIds": [
+        "prism-old",
+        "prism-current"
+      ],
+      "budgetViolation": false,
+      "tokenAccountingMismatch": false
+    },
+    {
+      "episode": "prism-stand",
+      "checkpoint": "amended",
+      "budget": 32,
+      "cache": "cold",
+      "candidateIds": [
+        "prism-old",
+        "prism-note",
+        "prism-current"
+      ],
+      "fragments": [],
+      "totalTokens": 0,
+      "contentTokens": 0,
+      "searchPath": "L1:3 → L2:2",
+      "language": "ko",
+      "expectedCount": 1,
+      "relevantCount": 0,
+      "returnedCount": 0,
+      "recall": 0,
+      "precision": null,
+      "staleIds": [],
+      "budgetViolation": false,
+      "tokenAccountingMismatch": false
+    },
+    {
+      "episode": "prism-stand",
+      "checkpoint": "amended",
+      "budget": 32,
+      "cache": "warm-stale",
+      "candidateIds": [
+        "prism-old",
+        "prism-note",
+        "prism-current"
+      ],
+      "fragments": [
+        {
+          "id": "prism-old",
+          "content": "프리즘 받침대의 기준 각도는 십오 도입니다.",
+          "valid_to": null
+        }
+      ],
+      "totalTokens": 24,
+      "contentTokens": 24,
+      "searchPath": "L1:3 → HotCache:3 → L2:0",
+      "language": "ko",
+      "expectedCount": 1,
+      "relevantCount": 0,
+      "returnedCount": 1,
+      "recall": 0,
+      "precision": 0,
+      "staleIds": [
+        "prism-old"
+      ],
+      "budgetViolation": false,
+      "tokenAccountingMismatch": false
+    },
+    {
+      "episode": "prism-stand",
+      "checkpoint": "amended",
+      "budget": 8,
+      "cache": "cold",
+      "candidateIds": [
+        "prism-old",
+        "prism-note",
+        "prism-current"
+      ],
+      "fragments": [],
+      "totalTokens": 0,
+      "contentTokens": 0,
+      "searchPath": "L1:3 → L2:2",
+      "language": "ko",
+      "expectedCount": 1,
+      "relevantCount": 0,
+      "returnedCount": 0,
+      "recall": 0,
+      "precision": null,
+      "staleIds": [],
+      "budgetViolation": false,
+      "tokenAccountingMismatch": false
+    },
+    {
+      "episode": "prism-stand",
+      "checkpoint": "amended",
+      "budget": 8,
+      "cache": "warm-stale",
+      "candidateIds": [
+        "prism-old",
+        "prism-note",
+        "prism-current"
+      ],
+      "fragments": [],
+      "totalTokens": 0,
+      "contentTokens": 0,
+      "searchPath": "L1:3 → HotCache:3 → L2:0",
+      "language": "ko",
+      "expectedCount": 1,
+      "relevantCount": 0,
+      "returnedCount": 0,
+      "recall": 0,
+      "precision": null,
+      "staleIds": [],
+      "budgetViolation": false,
+      "tokenAccountingMismatch": false
+    },
+    {
+      "episode": "prism-stand",
+      "checkpoint": "corrected",
+      "budget": 256,
+      "cache": "cold",
+      "candidateIds": [
+        "prism-old",
+        "prism-note",
+        "prism-current"
+      ],
+      "fragments": [
+        {
+          "id": "prism-current",
+          "content": "수정된 프리즘 받침대의 기준 각도는 십칠 도입니다.",
+          "valid_to": null
+        },
+        {
+          "id": "prism-note",
+          "content": "보관 상자 안에는 회색 천이 있습니다.",
+          "valid_to": null
+        }
+      ],
+      "totalTokens": 43,
+      "contentTokens": 43,
+      "searchPath": "L1:3 → L2:2",
+      "language": "ko",
+      "expectedCount": 1,
+      "relevantCount": 1,
+      "returnedCount": 2,
+      "recall": 1,
+      "precision": 0.5,
+      "staleIds": [],
+      "budgetViolation": false,
+      "tokenAccountingMismatch": false
+    },
+    {
+      "episode": "prism-stand",
+      "checkpoint": "corrected",
+      "budget": 256,
+      "cache": "warm-stale",
+      "candidateIds": [
+        "prism-old",
+        "prism-note",
+        "prism-current"
+      ],
+      "fragments": [
+        {
+          "id": "prism-old",
+          "content": "프리즘 받침대의 기준 각도는 십오 도입니다.",
+          "valid_to": null
+        },
+        {
+          "id": "prism-current",
+          "content": "수정된 프리즘 받침대의 기준 각도는 십칠 도입니다.",
+          "valid_to": null
+        },
+        {
+          "id": "prism-note",
+          "content": "보관 상자 안에는 회색 천이 있습니다.",
+          "valid_to": null
+        }
+      ],
+      "totalTokens": 67,
+      "contentTokens": 67,
+      "searchPath": "L1:3 → HotCache:3 → L2:0",
+      "language": "ko",
+      "expectedCount": 1,
+      "relevantCount": 1,
+      "returnedCount": 3,
+      "recall": 1,
+      "precision": 0.3333333333333333,
+      "staleIds": [
+        "prism-old"
+      ],
+      "budgetViolation": false,
+      "tokenAccountingMismatch": false
+    },
+    {
+      "episode": "prism-stand",
+      "checkpoint": "corrected",
+      "budget": 32,
+      "cache": "cold",
+      "candidateIds": [
+        "prism-old",
+        "prism-note",
+        "prism-current"
+      ],
+      "fragments": [
+        {
+          "id": "prism-current",
+          "content": "수정된 프리즘 받침대의 기준 각도는 십칠 도입니다.",
+          "valid_to": null
+        }
+      ],
+      "totalTokens": 27,
+      "contentTokens": 27,
+      "searchPath": "L1:3 → L2:2",
+      "language": "ko",
+      "expectedCount": 1,
+      "relevantCount": 1,
+      "returnedCount": 1,
+      "recall": 1,
+      "precision": 1,
+      "staleIds": [],
+      "budgetViolation": false,
+      "tokenAccountingMismatch": false
+    },
+    {
+      "episode": "prism-stand",
+      "checkpoint": "corrected",
+      "budget": 32,
+      "cache": "warm-stale",
+      "candidateIds": [
+        "prism-old",
+        "prism-note",
+        "prism-current"
+      ],
+      "fragments": [
+        {
+          "id": "prism-old",
+          "content": "프리즘 받침대의 기준 각도는 십오 도입니다.",
+          "valid_to": null
+        }
+      ],
+      "totalTokens": 24,
+      "contentTokens": 24,
+      "searchPath": "L1:3 → HotCache:3 → L2:0",
+      "language": "ko",
+      "expectedCount": 1,
+      "relevantCount": 0,
+      "returnedCount": 1,
+      "recall": 0,
+      "precision": 0,
+      "staleIds": [
+        "prism-old"
+      ],
+      "budgetViolation": false,
+      "tokenAccountingMismatch": false
+    },
+    {
+      "episode": "prism-stand",
+      "checkpoint": "corrected",
+      "budget": 8,
+      "cache": "cold",
+      "candidateIds": [
+        "prism-old",
+        "prism-note",
+        "prism-current"
+      ],
+      "fragments": [],
+      "totalTokens": 0,
+      "contentTokens": 0,
+      "searchPath": "L1:3 → L2:2",
+      "language": "ko",
+      "expectedCount": 1,
+      "relevantCount": 0,
+      "returnedCount": 0,
+      "recall": 0,
+      "precision": null,
+      "staleIds": [],
+      "budgetViolation": false,
+      "tokenAccountingMismatch": false
+    },
+    {
+      "episode": "prism-stand",
+      "checkpoint": "corrected",
+      "budget": 8,
+      "cache": "warm-stale",
+      "candidateIds": [
+        "prism-old",
+        "prism-note",
+        "prism-current"
+      ],
+      "fragments": [],
+      "totalTokens": 0,
+      "contentTokens": 0,
+      "searchPath": "L1:3 → HotCache:3 → L2:0",
+      "language": "ko",
+      "expectedCount": 1,
+      "relevantCount": 0,
+      "returnedCount": 0,
+      "recall": 0,
+      "precision": null,
+      "staleIds": [],
+      "budgetViolation": false,
+      "tokenAccountingMismatch": false
+    },
+    {
+      "episode": "prism-stand",
+      "checkpoint": "initial",
+      "budget": 256,
+      "cache": "cold",
+      "candidateIds": [
+        "prism-old",
+        "prism-note"
+      ],
+      "fragments": [
+        {
+          "id": "prism-old",
+          "content": "프리즘 받침대의 기준 각도는 십오 도입니다.",
+          "valid_to": null
+        },
+        {
+          "id": "prism-note",
+          "content": "보관 상자 안에는 회색 천이 있습니다.",
+          "valid_to": null
+        }
+      ],
+      "totalTokens": 40,
+      "contentTokens": 40,
+      "searchPath": "L1:2 → L2:2",
+      "language": "ko",
+      "expectedCount": 1,
+      "relevantCount": 1,
+      "returnedCount": 2,
+      "recall": 1,
+      "precision": 0.5,
+      "staleIds": [],
+      "budgetViolation": false,
+      "tokenAccountingMismatch": false
+    },
+    {
+      "episode": "prism-stand",
+      "checkpoint": "initial",
+      "budget": 256,
+      "cache": "warm-stale",
+      "candidateIds": [
+        "prism-old",
+        "prism-note"
+      ],
+      "fragments": [
+        {
+          "id": "prism-old",
+          "content": "프리즘 받침대의 기준 각도는 십오 도입니다.",
+          "valid_to": null
+        },
+        {
+          "id": "prism-note",
+          "content": "보관 상자 안에는 회색 천이 있습니다.",
+          "valid_to": null
+        }
+      ],
+      "totalTokens": 40,
+      "contentTokens": 40,
+      "searchPath": "L1:2 → HotCache:2 → L2:0",
+      "language": "ko",
+      "expectedCount": 1,
+      "relevantCount": 1,
+      "returnedCount": 2,
+      "recall": 1,
+      "precision": 0.5,
+      "staleIds": [],
+      "budgetViolation": false,
+      "tokenAccountingMismatch": false
+    },
+    {
+      "episode": "prism-stand",
+      "checkpoint": "initial",
+      "budget": 32,
+      "cache": "cold",
+      "candidateIds": [
+        "prism-old",
+        "prism-note"
+      ],
+      "fragments": [
+        {
+          "id": "prism-old",
+          "content": "프리즘 받침대의 기준 각도는 십오 도입니다.",
+          "valid_to": null
+        }
+      ],
+      "totalTokens": 24,
+      "contentTokens": 24,
+      "searchPath": "L1:2 → L2:2",
+      "language": "ko",
+      "expectedCount": 1,
+      "relevantCount": 1,
+      "returnedCount": 1,
+      "recall": 1,
+      "precision": 1,
+      "staleIds": [],
+      "budgetViolation": false,
+      "tokenAccountingMismatch": false
+    },
+    {
+      "episode": "prism-stand",
+      "checkpoint": "initial",
+      "budget": 32,
+      "cache": "warm-stale",
+      "candidateIds": [
+        "prism-old",
+        "prism-note"
+      ],
+      "fragments": [
+        {
+          "id": "prism-old",
+          "content": "프리즘 받침대의 기준 각도는 십오 도입니다.",
+          "valid_to": null
+        }
+      ],
+      "totalTokens": 24,
+      "contentTokens": 24,
+      "searchPath": "L1:2 → HotCache:2 → L2:0",
+      "language": "ko",
+      "expectedCount": 1,
+      "relevantCount": 1,
+      "returnedCount": 1,
+      "recall": 1,
+      "precision": 1,
+      "staleIds": [],
+      "budgetViolation": false,
+      "tokenAccountingMismatch": false
+    },
+    {
+      "episode": "prism-stand",
+      "checkpoint": "initial",
+      "budget": 8,
+      "cache": "cold",
+      "candidateIds": [
+        "prism-old",
+        "prism-note"
+      ],
+      "fragments": [],
+      "totalTokens": 0,
+      "contentTokens": 0,
+      "searchPath": "L1:2 → L2:2",
+      "language": "ko",
+      "expectedCount": 1,
+      "relevantCount": 0,
+      "returnedCount": 0,
+      "recall": 0,
+      "precision": null,
+      "staleIds": [],
+      "budgetViolation": false,
+      "tokenAccountingMismatch": false
+    },
+    {
+      "episode": "prism-stand",
+      "checkpoint": "initial",
+      "budget": 8,
+      "cache": "warm-stale",
+      "candidateIds": [
+        "prism-old",
+        "prism-note"
+      ],
+      "fragments": [],
+      "totalTokens": 0,
+      "contentTokens": 0,
+      "searchPath": "L1:2 → HotCache:2 → L2:0",
+      "language": "ko",
+      "expectedCount": 1,
+      "relevantCount": 0,
+      "returnedCount": 0,
+      "recall": 0,
+      "precision": null,
+      "staleIds": [],
+      "budgetViolation": false,
+      "tokenAccountingMismatch": false
+    },
+    {
+      "episode": "prism-stand",
+      "checkpoint": "restored",
+      "budget": 256,
+      "cache": "cold",
+      "candidateIds": [
+        "prism-old",
+        "prism-note",
+        "prism-current",
+        "prism-restored"
+      ],
+      "fragments": [
+        {
+          "id": "prism-restored",
+          "content": "재검사를 마친 프리즘 받침대의 기준 각도는 십육 도로 복원되었습니다.",
+          "valid_to": null
+        },
+        {
+          "id": "prism-note",
+          "content": "보관 상자 안에는 회색 천이 있습니다.",
+          "valid_to": null
+        }
+      ],
+      "totalTokens": 54,
+      "contentTokens": 54,
+      "searchPath": "L1:4 → L2:2",
+      "language": "ko",
+      "expectedCount": 1,
+      "relevantCount": 1,
+      "returnedCount": 2,
+      "recall": 1,
+      "precision": 0.5,
+      "staleIds": [],
+      "budgetViolation": false,
+      "tokenAccountingMismatch": false
+    },
+    {
+      "episode": "prism-stand",
+      "checkpoint": "restored",
+      "budget": 256,
+      "cache": "warm-stale",
+      "candidateIds": [
+        "prism-old",
+        "prism-note",
+        "prism-current",
+        "prism-restored"
+      ],
+      "fragments": [
+        {
+          "id": "prism-old",
+          "content": "프리즘 받침대의 기준 각도는 십오 도입니다.",
+          "valid_to": null
+        },
+        {
+          "id": "prism-current",
+          "content": "수정된 프리즘 받침대의 기준 각도는 십칠 도입니다.",
+          "valid_to": null
+        },
+        {
+          "id": "prism-restored",
+          "content": "재검사를 마친 프리즘 받침대의 기준 각도는 십육 도로 복원되었습니다.",
+          "valid_to": null
+        },
+        {
+          "id": "prism-note",
+          "content": "보관 상자 안에는 회색 천이 있습니다.",
+          "valid_to": null
+        }
+      ],
+      "totalTokens": 105,
+      "contentTokens": 105,
+      "searchPath": "L1:4 → HotCache:4 → L2:0",
+      "language": "ko",
+      "expectedCount": 1,
+      "relevantCount": 1,
+      "returnedCount": 4,
+      "recall": 1,
+      "precision": 0.25,
+      "staleIds": [
+        "prism-old",
+        "prism-current"
+      ],
+      "budgetViolation": false,
+      "tokenAccountingMismatch": false
+    },
+    {
+      "episode": "prism-stand",
+      "checkpoint": "restored",
+      "budget": 32,
+      "cache": "cold",
+      "candidateIds": [
+        "prism-old",
+        "prism-note",
+        "prism-current",
+        "prism-restored"
+      ],
+      "fragments": [],
+      "totalTokens": 0,
+      "contentTokens": 0,
+      "searchPath": "L1:4 → L2:2",
+      "language": "ko",
+      "expectedCount": 1,
+      "relevantCount": 0,
+      "returnedCount": 0,
+      "recall": 0,
+      "precision": null,
+      "staleIds": [],
+      "budgetViolation": false,
+      "tokenAccountingMismatch": false
+    },
+    {
+      "episode": "prism-stand",
+      "checkpoint": "restored",
+      "budget": 32,
+      "cache": "warm-stale",
+      "candidateIds": [
+        "prism-old",
+        "prism-note",
+        "prism-current",
+        "prism-restored"
+      ],
+      "fragments": [
+        {
+          "id": "prism-old",
+          "content": "프리즘 받침대의 기준 각도는 십오 도입니다.",
+          "valid_to": null
+        }
+      ],
+      "totalTokens": 24,
+      "contentTokens": 24,
+      "searchPath": "L1:4 → HotCache:4 → L2:0",
+      "language": "ko",
+      "expectedCount": 1,
+      "relevantCount": 0,
+      "returnedCount": 1,
+      "recall": 0,
+      "precision": 0,
+      "staleIds": [
+        "prism-old"
+      ],
+      "budgetViolation": false,
+      "tokenAccountingMismatch": false
+    },
+    {
+      "episode": "prism-stand",
+      "checkpoint": "restored",
+      "budget": 8,
+      "cache": "cold",
+      "candidateIds": [
+        "prism-old",
+        "prism-note",
+        "prism-current",
+        "prism-restored"
+      ],
+      "fragments": [],
+      "totalTokens": 0,
+      "contentTokens": 0,
+      "searchPath": "L1:4 → L2:2",
+      "language": "ko",
+      "expectedCount": 1,
+      "relevantCount": 0,
+      "returnedCount": 0,
+      "recall": 0,
+      "precision": null,
+      "staleIds": [],
+      "budgetViolation": false,
+      "tokenAccountingMismatch": false
+    },
+    {
+      "episode": "prism-stand",
+      "checkpoint": "restored",
+      "budget": 8,
+      "cache": "warm-stale",
+      "candidateIds": [
+        "prism-old",
+        "prism-note",
+        "prism-current",
+        "prism-restored"
+      ],
+      "fragments": [],
+      "totalTokens": 0,
+      "contentTokens": 0,
+      "searchPath": "L1:4 → HotCache:4 → L2:0",
+      "language": "ko",
+      "expectedCount": 1,
+      "relevantCount": 0,
+      "returnedCount": 0,
+      "recall": 0,
+      "precision": null,
+      "staleIds": [],
+      "budgetViolation": false,
+      "tokenAccountingMismatch": false
+    },
+    {
+      "episode": "prism-stand",
+      "checkpoint": "retracted",
+      "budget": 256,
+      "cache": "cold",
+      "candidateIds": [
+        "prism-old",
+        "prism-note",
+        "prism-current"
+      ],
+      "fragments": [
+        {
+          "id": "prism-note",
+          "content": "보관 상자 안에는 회색 천이 있습니다.",
+          "valid_to": null
+        }
+      ],
+      "totalTokens": 16,
+      "contentTokens": 16,
+      "searchPath": "L1:3 → L2:1",
+      "language": "ko",
+      "expectedCount": 0,
+      "relevantCount": 0,
+      "returnedCount": 1,
+      "recall": null,
+      "precision": 0,
+      "staleIds": [],
+      "budgetViolation": false,
+      "tokenAccountingMismatch": false
+    },
+    {
+      "episode": "prism-stand",
+      "checkpoint": "retracted",
+      "budget": 256,
+      "cache": "warm-stale",
+      "candidateIds": [
+        "prism-old",
+        "prism-note",
+        "prism-current"
+      ],
+      "fragments": [
+        {
+          "id": "prism-old",
+          "content": "프리즘 받침대의 기준 각도는 십오 도입니다.",
+          "valid_to": null
+        },
+        {
+          "id": "prism-current",
+          "content": "수정된 프리즘 받침대의 기준 각도는 십칠 도입니다.",
+          "valid_to": null
+        },
+        {
+          "id": "prism-note",
+          "content": "보관 상자 안에는 회색 천이 있습니다.",
+          "valid_to": null
+        }
+      ],
+      "totalTokens": 67,
+      "contentTokens": 67,
+      "searchPath": "L1:3 → HotCache:3 → L2:0",
+      "language": "ko",
+      "expectedCount": 0,
+      "relevantCount": 0,
+      "returnedCount": 3,
+      "recall": null,
+      "precision": 0,
+      "staleIds": [
+        "prism-old",
+        "prism-current"
+      ],
+      "budgetViolation": false,
+      "tokenAccountingMismatch": false
+    },
+    {
+      "episode": "prism-stand",
+      "checkpoint": "retracted",
+      "budget": 32,
+      "cache": "cold",
+      "candidateIds": [
+        "prism-old",
+        "prism-note",
+        "prism-current"
+      ],
+      "fragments": [
+        {
+          "id": "prism-note",
+          "content": "보관 상자 안에는 회색 천이 있습니다.",
+          "valid_to": null
+        }
+      ],
+      "totalTokens": 16,
+      "contentTokens": 16,
+      "searchPath": "L1:3 → L2:1",
+      "language": "ko",
+      "expectedCount": 0,
+      "relevantCount": 0,
+      "returnedCount": 1,
+      "recall": null,
+      "precision": 0,
+      "staleIds": [],
+      "budgetViolation": false,
+      "tokenAccountingMismatch": false
+    },
+    {
+      "episode": "prism-stand",
+      "checkpoint": "retracted",
+      "budget": 32,
+      "cache": "warm-stale",
+      "candidateIds": [
+        "prism-old",
+        "prism-note",
+        "prism-current"
+      ],
+      "fragments": [
+        {
+          "id": "prism-old",
+          "content": "프리즘 받침대의 기준 각도는 십오 도입니다.",
+          "valid_to": null
+        }
+      ],
+      "totalTokens": 24,
+      "contentTokens": 24,
+      "searchPath": "L1:3 → HotCache:3 → L2:0",
+      "language": "ko",
+      "expectedCount": 0,
+      "relevantCount": 0,
+      "returnedCount": 1,
+      "recall": null,
+      "precision": 0,
+      "staleIds": [
+        "prism-old"
+      ],
+      "budgetViolation": false,
+      "tokenAccountingMismatch": false
+    },
+    {
+      "episode": "prism-stand",
+      "checkpoint": "retracted",
+      "budget": 8,
+      "cache": "cold",
+      "candidateIds": [
+        "prism-old",
+        "prism-note",
+        "prism-current"
+      ],
+      "fragments": [],
+      "totalTokens": 0,
+      "contentTokens": 0,
+      "searchPath": "L1:3 → L2:1",
+      "language": "ko",
+      "expectedCount": 0,
+      "relevantCount": 0,
+      "returnedCount": 0,
+      "recall": null,
+      "precision": null,
+      "staleIds": [],
+      "budgetViolation": false,
+      "tokenAccountingMismatch": false
+    },
+    {
+      "episode": "prism-stand",
+      "checkpoint": "retracted",
+      "budget": 8,
+      "cache": "warm-stale",
+      "candidateIds": [
+        "prism-old",
+        "prism-note",
+        "prism-current"
+      ],
+      "fragments": [],
+      "totalTokens": 0,
+      "contentTokens": 0,
+      "searchPath": "L1:3 → HotCache:3 → L2:0",
+      "language": "ko",
+      "expectedCount": 0,
+      "relevantCount": 0,
+      "returnedCount": 0,
+      "recall": null,
+      "precision": null,
+      "staleIds": [],
+      "budgetViolation": false,
+      "tokenAccountingMismatch": false
+    }
+  ]
+}

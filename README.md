@@ -27,7 +27,8 @@ For a reproducible offline check of correction/retraction recall and content-tok
 budgets, run `npm run --silent eval:recall` with Node.js 24. This uses production
 recall code and synthetic storage, with no database or model required. See the
 [offline recall evaluation](docs/operations/offline-recall-evaluation.md) for the
-negative control, report definitions and limits.
+negative control, report definitions and limits, and [bench/RESULTS.md](bench/RESULTS.md)
+for a recorded run.
 
 ## Install from npm
 
