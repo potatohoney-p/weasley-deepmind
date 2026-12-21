@@ -4,7 +4,7 @@
 
 ## Testing
 - [ ] `npm test` passes
-- [ ] `npx eslint . --max-warnings 0` passes
+- [ ] `npm run lint` passes with 0 errors (existing warnings are not enforced yet; add no new ones)
 - [ ] Manual smoke test performed
 
 ## Migration

@@ -19,7 +19,7 @@ jobs:
       - run: npm ci
       - name: Lint
         run: npm run lint
-      - name: All unit tests (Jest + node:test)
+      - name: Unit tests (node:test)
         run: npm test
       - name: Offline integration tests (DB-required cases skip)
         run: npm run test:integration

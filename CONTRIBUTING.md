@@ -83,7 +83,9 @@ after(async () => {
 ## Pull Request Checklist
 
 - [ ] `npm run test:ci` passes (`npm test && npm run test:integration`) — CI single gate
-- [ ] `npx eslint . --max-warnings 0` passes
+- [ ] `npm run lint` passes with 0 errors (this is what CI checks). The code base still has existing
+  `no-unused-vars` warnings, so `--max-warnings 0` is not enforced yet; do not add new warnings in the
+  files you change
 - [ ] New migration file if DB schema changed; run `npm run lint:migrations` to verify body-only convention (see `docs/migration-conventions.md`)
 - [ ] `docs/features.md` ledger updated for any new or removed feature
 - [ ] `docs/concurrency.md` updated if a new write path is introduced
