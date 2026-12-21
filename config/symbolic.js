@@ -1,7 +1,8 @@
 /**
  * Symbolic Memory v2.8.0 환경변수
  *
- * 작성자: Weasley Open Source
+ * 작성자: 최진호
+ * Modified by potatohoney-p (2026)
  * 작성일: 2026-04-15
  *
  * Phase 0 원칙: 모든 플래그 기본값 false/noop. Phase 별 순차 enable.

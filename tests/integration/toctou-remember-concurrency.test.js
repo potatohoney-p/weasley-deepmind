@@ -1,7 +1,8 @@
 /**
  * TOCTOU 동시성 통합 테스트 — WEASLEY_DEEPMIND_REMEMBER_ATOMIC=true 경로 검증
  *
- * 작성자: Weasley Open Source
+ * 작성자: 최진호
+ * Modified by potatohoney-p (2026)
  * 작성일: 2026-04-19
  * 수정일: 2026-04-19 (Phase 3 FragmentWriter.insert 오버로드 완료 — 단언 방향 반전)
  *

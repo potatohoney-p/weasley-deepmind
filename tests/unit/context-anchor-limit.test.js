@@ -1,7 +1,8 @@
 /**
  * 앵커 주입 개수 설정(maxAnchorFragments / WEASLEY_DEEPMIND_CONTEXT_ANCHOR_LIMIT) 단위 테스트
  *
- * 작성자: Weasley Open Source
+ * 작성자: 최진호
+ * Modified by potatohoney-p (2026)
  * 작성일: 2026-07-14
  *
  * env 클램프 규칙과 #loadAnchorMemory LIMIT 바인딩,

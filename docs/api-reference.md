@@ -1,6 +1,7 @@
 # API Reference
 
-작성자: Weasley Open Source
+작성자: 최진호
+Modified by potatohoney-p (2026)
 수정일: 2026-06-16
 
 MCP 도구 상세는 [SKILL.md](../SKILL.md) 참조.

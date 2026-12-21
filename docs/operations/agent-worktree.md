@@ -1,6 +1,7 @@
 # agent-worktree
 
-작성자: Weasley Open Source
+작성자: 최진호
+Modified by potatohoney-p (2026)
 작성일: 2026-05-13
 
 에이전트 도구가 isolation worktree를 생성한 뒤 회수하지 않아 워크트리가 누적되는 문제의 원인, 운영 정책, 점검 명령, cron 설정을 정리한다.

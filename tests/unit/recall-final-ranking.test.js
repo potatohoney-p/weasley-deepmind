@@ -1,7 +1,8 @@
 /**
  * recall 최종 정렬 점수 함수 단위 테스트
  *
- * 작성자: Weasley Open Source
+ * 작성자: 최진호
+ * Modified by potatohoney-p (2026)
  * 작성일: 2026-05-15
  *
  * computeRecallScore: rerankerScore 보존 + 제한된 lexical 보정 + origin 분기 검증

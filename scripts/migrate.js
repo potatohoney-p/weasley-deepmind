@@ -2,7 +2,8 @@
 /**
  * migrate.js — 경량 DB 마이그레이션 러너
  *
- * 작성자: Weasley Open Source
+ * 작성자: 최진호
+ * Modified by potatohoney-p (2026)
  * 수정일: 2026-04-20 (v2.12.0 문서 현행화 반영)
  *
  * 목적: lib/memory/migration-NNN-*.sql 파일을 번호 순으로 자동 탐지하여 실행한다.

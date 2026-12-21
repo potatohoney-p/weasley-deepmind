@@ -1,6 +1,7 @@
 -- migration-032-fragment-claims.sql
 -- v2.8.0 Symbolic Memory Phase 0: fragment_claims 테이블
--- 작성자: Weasley Open Source
+-- 작성자: 최진호
+-- Modified by potatohoney-p (2026)
 -- 작성일: 2026-04-15
 --
 -- 목적: Neurosymbolic 기억 시스템의 정규화된 claim 저장소

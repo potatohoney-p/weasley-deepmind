@@ -1,7 +1,8 @@
 /**
  * ProactiveRecall gate 통합 단위 테스트
  *
- * 작성자: Weasley Open Source
+ * 작성자: 최진호
+ * Modified by potatohoney-p (2026)
  * 작성일: 2026-05-19
  *
  * mode/workspace/caseIdPolicy 조합 8가지 시나리오 검증.

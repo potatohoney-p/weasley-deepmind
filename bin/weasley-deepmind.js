@@ -2,6 +2,10 @@
 /**
  * Weasley DeepMind CLI entrypoint.
  *
+ * 작성자: 최진호
+ * Modified by potatohoney-p (2026)
+ * 작성일: 2026-05-26
+ *
  * 서브커맨드를 lazy-import 방식으로 디스패치한다. `--remote <URL>` 지정 시
  * 일부 명령(recall/remember/stats/inspect/session)을 원격 MCP 서버로 위임하고,
  * 로컬 전용 명령은 즉시 거부한다. 명령 실행 후 백그라운드에서 24시간 캐시 기반

@@ -1,6 +1,7 @@
 # 로컬 임베딩 Provider 사용 가이드
 
-작성자: Weasley Open Source
+작성자: 최진호
+Modified by potatohoney-p (2026)
 작성일: 2026-04-18
 수정일: 2026-04-29
 

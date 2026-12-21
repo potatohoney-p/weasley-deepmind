@@ -1,7 +1,8 @@
 /**
  * E2E Test - 핵심 경로 (remember → recall → amend → forget)
  *
- * 작성자: Weasley Open Source
+ * 작성자: 최진호
+ * Modified by potatohoney-p (2026)
  * 작성일: 2026-03-29
  *
  * MemoryManager를 통한 CRUD 전체 흐름 검증.

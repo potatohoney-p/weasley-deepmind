@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
 # smoke-test-symbolic.sh — v2.8.0 Symbolic Memory end-to-end smoke 검증
 #
-# 작성자: Weasley Open Source
+# 작성자: 최진호
+# Modified by potatohoney-p (2026)
 # 작성일: 2026-04-16
 # 수정일: 2026-04-20 (v2.12.0 문서 현행화 반영)
 #

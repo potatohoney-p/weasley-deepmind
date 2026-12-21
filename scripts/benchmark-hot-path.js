@@ -2,7 +2,8 @@
 /**
  * benchmark-hot-path.js — hot path p50/p95/p99 latency 측정
  *
- * 작성자: Weasley Open Source
+ * 작성자: 최진호
+ * Modified by potatohoney-p (2026)
  * 수정일: 2026-04-20 (v2.12.0 문서 현행화 반영)
  *
  * 목적: remember/recall/link/reflect 4개 hot path의 p50/p95/p99 latency를 측정하여

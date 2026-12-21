@@ -1,7 +1,8 @@
 /**
  * Admin 라우트 계약 테스트
  *
- * 작성자: Weasley Open Source
+ * 작성자: 최진호
+ * Modified by potatohoney-p (2026)
  * 작성일: 2026-03-26
  *
  * handleAdminApi의 라우팅, 인증, 응답 형태 계약을 검증한다.

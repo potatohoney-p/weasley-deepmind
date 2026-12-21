@@ -1,7 +1,8 @@
 /**
  * Admin 로그 뷰어 API 테스트
  *
- * 작성자: Weasley Open Source
+ * 작성자: 최진호
+ * Modified by potatohoney-p (2026)
  * 작성일: 2026-03-26
  *
  * /logs/files, /logs/read, /logs/stats 엔드포인트의 라우팅, 인증, 응답 형태를 검증한다.

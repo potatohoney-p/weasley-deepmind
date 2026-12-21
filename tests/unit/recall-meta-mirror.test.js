@@ -1,7 +1,8 @@
 /**
  * v3.1.0 응답 메타 _meta 단일 경로 단위 테스트
  *
- * 작성자: Weasley Open Source
+ * 작성자: 최진호
+ * Modified by potatohoney-p (2026)
  * 작성일: 2026-04-21
  *
  * v3.0.0까지 제공되던 top-level mirror 필드(_searchEventId / _weasley_deepmind_hint / _suggestion)가

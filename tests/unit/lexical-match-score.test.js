@@ -1,7 +1,8 @@
 /**
  * lexical 일치 점수 / implicit keyword 추출 단위 테스트
  *
- * 작성자: Weasley Open Source
+ * 작성자: 최진호
+ * Modified by potatohoney-p (2026)
  * 작성일: 2026-05-15
  */
 

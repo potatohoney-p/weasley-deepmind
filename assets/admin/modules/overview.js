@@ -1,7 +1,8 @@
 /**
  * Weasley DeepMind Admin Console — Overview 대시보드 뷰
  *
- * 작성자: Weasley Open Source
+ * 작성자: 최진호
+ * Modified by potatohoney-p (2026)
  * 작성일: 2026-04-07
  */
 

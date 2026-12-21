@@ -1,6 +1,7 @@
 # 통합 테스트 실행 가이드
 
-작성자: Weasley Open Source
+작성자: 최진호
+Modified by potatohoney-p (2026)
 작성일: 2026-04-18
 수정일: 2026-04-29 (v3.2.0 Phase 1~7 신규 통합 테스트 4건 추가)
 

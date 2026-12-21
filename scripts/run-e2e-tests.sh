@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
 # run-e2e-tests.sh — Docker 기반 E2E 테스트 러너
 #
-# 작성자: Weasley Open Source
+# 작성자: 최진호
+# Modified by potatohoney-p (2026)
 # 수정일: 2026-04-20 (v2.12.0 문서 현행화 반영)
 #
 # 목적: docker-compose.test.yml의 postgres-test 컨테이너를 기동하고

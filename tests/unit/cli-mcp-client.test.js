@@ -3,7 +3,8 @@
  *
  * mock HTTP 서버(node:http)를 임의 포트에 띄워서 McpClient 왕복 검증.
  *
- * 작성자: Weasley Open Source
+ * 작성자: 최진호
+ * Modified by potatohoney-p (2026)
  * 작성일: 2026-04-20
  */
 

@@ -2,7 +2,8 @@
 /**
  * backfill-claims.js — 기존 파편에 ClaimExtractor 소급 실행
  *
- * 작성자: Weasley Open Source
+ * 작성자: 최진호
+ * Modified by potatohoney-p (2026)
  * 수정일: 2026-04-20 (v2.12.0 문서 현행화 반영)
  *
  * 목적: v2.7.0 이전 코퍼스에 ClaimExtractor를 소급 실행하여 fragment_claims 테이블을 채운다.
@@ -17,7 +18,7 @@
  *       --min-confidence 0..1, --dry-run, --verbose
  * 전제: 실행 전 반드시 --dry-run으로 추출 볼륨과 tenant_violations 수치를 확인한다.
  *
- * 작성자: Weasley Open Source
+ * 작성자: 최진호
  * 수정일: 2026-04-19
  *
  * 목적: Phase 1 Shadow 진입 시 기존 v2.7.0 파편(미추출 상태)을 대상으로

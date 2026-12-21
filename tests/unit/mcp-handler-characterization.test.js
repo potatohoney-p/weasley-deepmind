@@ -1,7 +1,8 @@
 /**
  * mcp-handler.js 특성화(characterization) 테스트
  *
- * 작성자: Weasley Open Source
+ * 작성자: 최진호
+ * Modified by potatohoney-p (2026)
  * 작성일: 2026-06-15
  *
  * 목적: handleMcpPost()를 분해하기 전에 현재 동작을 고정한다.

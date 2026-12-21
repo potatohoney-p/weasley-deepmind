@@ -1,7 +1,8 @@
 /**
  * R12 회귀 통합 테스트 — reflect 큰 페이로드 TDZ 회귀 가드
  *
- * 작성자: Weasley Open Source
+ * 작성자: 최진호
+ * Modified by potatohoney-p (2026)
  * 작성일: 2026-04-20
  *
  * 배경 (docs/plans/2026-04-19-tech-debt-audit.md R12):

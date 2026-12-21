@@ -1,7 +1,8 @@
 /**
  * EMBEDDING_PROVIDER=transformers config 가드 단위 테스트
  *
- * 작성자: Weasley Open Source
+ * 작성자: 최진호
+ * Modified by potatohoney-p (2026)
  * 작성일: 2026-04-18
  *
  * config.js는 모듈 로드 시점에 throw하므로 독립 서브프로세스로 격리 검증한다.

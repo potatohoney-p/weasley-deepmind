@@ -1,5 +1,9 @@
 # Architecture
 
+작성자: 최진호
+Modified by potatohoney-p (2026)
+수정일: 2026-06-16
+
 ## 시스템 구조
 
 ```mermaid

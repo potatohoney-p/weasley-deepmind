@@ -1,7 +1,8 @@
 /**
  * ContextBuilder 단위 테스트
  *
- * 작성자: Weasley Open Source
+ * 작성자: 최진호
+ * Modified by potatohoney-p (2026)
  * 작성일: 2026-04-05
  *
  * recall을 mock하여 ContextBuilder.build()의 Core/WM/Anchor 조합,

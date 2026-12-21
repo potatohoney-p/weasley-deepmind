@@ -1,6 +1,7 @@
 # Recall 품질 검증 절차
 
-작성자: Weasley Open Source
+작성자: 최진호
+Modified by potatohoney-p (2026)
 작성일: 2026-07-16
 
 Offline correction/retraction and token-budget checks are now reproducible through

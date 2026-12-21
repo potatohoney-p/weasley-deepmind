@@ -1,6 +1,8 @@
 ---
 title: "Windows PowerShell Setup"
 date: 2026-03-13
+author: 최진호
+modified_by: potatohoney-p (2026)
 updated: 2026-04-20
 ---
 

@@ -4,7 +4,8 @@
  * WEASLEY_DEEPMIND_METRICS_DEFAULT 환경변수에 따른 collectDefaultMetrics 가드 동작 검증.
  * 모듈 캐시를 우회하기 위해 각 케이스마다 fresh import 를 사용한다.
  *
- * 작성자: Weasley Open Source
+ * 작성자: 최진호
+ * Modified by potatohoney-p (2026)
  * 작성일: 2026-04-20
  */
 

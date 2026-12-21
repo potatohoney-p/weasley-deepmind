@@ -2,7 +2,8 @@
 /**
  * test-llm-callers.mjs — LLM caller JSON 스키마 E2E 검증
  *
- * 작성자: Weasley Open Source
+ * 작성자: 최진호
+ * Modified by potatohoney-p (2026)
  * 수정일: 2026-04-20 (v2.12.0 문서 현행화 반영)
  *
  * 목적: AutoReflect, ConsolidatorGC, ContradictionDetector, MemoryEvaluator 4개 LLM caller가

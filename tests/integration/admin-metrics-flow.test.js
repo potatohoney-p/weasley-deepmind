@@ -1,7 +1,8 @@
 /**
  * admin-metrics-flow 통합 테스트
  *
- * 작성자: Weasley Open Source
+ * 작성자: 최진호
+ * Modified by potatohoney-p (2026)
  * 작성일: 2026-04-20
  *
  * 시나리오:

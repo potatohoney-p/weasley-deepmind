@@ -1,7 +1,8 @@
 /**
  * 스토리지 어댑터 계층 회귀 가드
  *
- * 작성자: Weasley Open Source
+ * 작성자: 최진호
+ * Modified by potatohoney-p (2026)
  * 작성일: 2026-05-13
  *
  * 검증 항목:

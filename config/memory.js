@@ -1,7 +1,8 @@
 /**
  * 기억 시스템 설정
  *
- * 작성자: Weasley Open Source
+ * 작성자: 최진호
+ * Modified by potatohoney-p (2026)
  * 작성일: 2026-02-25
  * 수정일: 2026-05-22 (morphemeIndex kanaMinChars, enableKuromoji 추가)
  */
@@ -178,7 +179,7 @@ export const MEMORY_CONFIG = {
   /**
    * ProactiveRecall 자동 링크 정책
    *
-   * 작성자: Weasley Open Source
+   * 작성자: 최진호
    * 수정일: 2026-05-19
    *
    * mode 값:
@@ -206,7 +207,7 @@ export const MEMORY_CONFIG = {
   /**
    * consolidate 실행 조건 및 위험 stage 활성화 설정
    *
-   * 작성자: Weasley Open Source
+   * 작성자: 최진호
    * 수정일: 2026-05-19
    */
   consolidate: {

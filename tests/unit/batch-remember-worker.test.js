@@ -1,6 +1,7 @@
 /**
  * batch-remember-worker.test.js
- * 작성자: Weasley Open Source / 수정일: 2026-06-19
+ * 작성자: 최진호 / 수정일: 2026-06-19
+ * Modified by potatohoney-p (2026)
  * 신뢰성 소비(ack/재시도/dead-letter) 검증 + start/stop drain 검증.
  */
 import { test, describe, beforeEach, mock } from "node:test";

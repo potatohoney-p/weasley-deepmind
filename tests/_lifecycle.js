@@ -1,7 +1,8 @@
 /**
  * 단위 테스트 lifecycle 헬퍼
  *
- * 작성자: Weasley Open Source
+ * 작성자: 최진호
+ * Modified by potatohoney-p (2026)
  * 작성일: 2026-04-20
  *
  * 테스트 종료 후 active handle/request 누수를 검출하는 헬퍼를 제공한다.

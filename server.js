@@ -1,7 +1,8 @@
 /**
  * Weasley DeepMind Server (HTTP) — Streamable HTTP / SSE / OAuth 2.0 엔드포인트.
  *
- * 작성자: Weasley Open Source
+ * 작성자: 최진호
+ * Modified by potatohoney-p (2026)
  * 작성일: 2026-01-30
  * 수정일: 2026-05-26
  *

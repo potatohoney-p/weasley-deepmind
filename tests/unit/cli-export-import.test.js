@@ -5,7 +5,8 @@
  * export.js / import.js의 usage export, JSON parse 에러 핸들링,
  * --dry-run 동작, --idempotent 중복 스킵 로직을 테스트한다.
  *
- * 작성자: Weasley Open Source
+ * 작성자: 최진호
+ * Modified by potatohoney-p (2026)
  * 작성일: 2026-04-20
  */
 

@@ -1,7 +1,8 @@
 /**
  * Unit tests: redactPrompt — 민감 데이터 마스킹
  *
- * 작성자: Weasley Open Source
+ * 작성자: 최진호
+ * Modified by potatohoney-p (2026)
  * 작성일: 2026-04-16
  */
 

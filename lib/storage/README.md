@@ -1,6 +1,7 @@
 # lib/storage — 스토리지 어댑터 계층
 
-작성자: Weasley Open Source
+작성자: 최진호
+Modified by potatohoney-p (2026)
 작성일: 2026-05-13
 
 ## 목적
