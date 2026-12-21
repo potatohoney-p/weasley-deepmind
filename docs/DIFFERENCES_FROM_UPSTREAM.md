@@ -11,7 +11,7 @@ code, and what was changed in this fork.
 | Project | AnchorMind (formerly memento-mcp), <https://github.com/JinHo-von-Choi/anchormind> |
 | Copyright holder | Jinho Choi. Upstream `LICENSE` line 189 at the import commit reads `Copyright 2026 Jinho Choi`. Upstream commit authors up to that commit include further contributors. |
 | License at the import point | Apache License 2.0 (upstream `LICENSE` and `package.json` `"license": "Apache-2.0"` at `6e6afca`). The upstream had no `NOTICE` file at that commit. |
-| Import commit | upstream `6e6afca1e5e40d33df3df0358553a8f26d53c3fc` (2026-07-27 22:28 +0900), the upstream main tip at import time and one commit after tag `v5.3.1` (`f50c74b`) |
+| Import commit | upstream `6e6afca1e5e40d33df3df0358553a8f26d53c3fc` (2026-07-27 22:28 +0900), the upstream main tip at import time and two commits after tag `v5.3.1` (`f50c74b`); the commit between them is `29a31b7` |
 | Imported in this repository as | root commit `30d0530` (2026-08-01). The upstream git history (851 commits up to `6e6afca`) was not carried over. |
 | Later upstream license | The upstream relicensed to AGPL-3.0 plus a commercial license in upstream commit `48367f4` (2026-11-10). Nothing from upstream after `6e6afca` has been imported. Upstream code dated after 2026-11-10 must not be ported into this Apache-2.0 repository. |
 
