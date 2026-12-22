@@ -23,7 +23,7 @@ cold cache and once with the old cache payloads left in place (warm/stale).
 
 | Item | Value |
 | --- | --- |
-| Commit | `53dad81` on branch `portfolio-upgrade-2026-12`, clean working tree. The runtime code, scripts and lockfile are the same at the branch head; later commits change only documentation, license notices and package metadata (`package.json`, `server.json`, `.github/FUNDING.yml`). |
+| Commit | `53dad81` on branch `portfolio-upgrade-2026-12`, clean working tree. Later commits change documentation, license notices and package metadata (`package.json`, `server.json`, `.github/FUNDING.yml`). The only edits to runtime files are one-line `Modified by` comments added in `551c5a9` (16 files under `lib/`); the scripts and lockfile are unchanged. |
 | Date | 2026-12-21 |
 | Environment | Windows 11 with Git Bash (MINGW64), Node.js 26.1.0, npm 11.13.0, dependencies installed with `npm ci` from the committed `package-lock.json`. The harness documentation targets Node.js 24, which is what CI uses. |
 | Command | `npm run --silent eval:recall > bench/results/eval-recall-current.json` |

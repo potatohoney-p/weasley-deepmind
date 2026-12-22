@@ -228,7 +228,7 @@ File-level status of the working tree on this branch, compared with upstream
 | --- | --- |
 | From upstream, identical to `6e6afca` | 387 (303 with an author line, 84 without) |
 | From upstream, changed in this fork, author line plus `Modified by` line | 175 |
-| From upstream, changed in this fork, no upstream author line, `Modified by` comment added (listed below) | 41 |
+| From upstream, changed in this fork, no upstream `작성자: 최진호` author line, `Modified by` comment added (listed below) | 41 |
 | From upstream, changed in this fork, no upstream author line, no `Modified by` line (listed below) | 27 |
 | New in this fork | 92 (88 at `762f5c7`, plus this document and the 3 files under `bench/`) |
 | Upstream files not in this repository | 15 (listed below) |
@@ -241,7 +241,7 @@ The new files are mostly tests (34 in `tests/unit/`, 15 in `tests/e2e/`, 2 in
 `SECURITY.md`, `CODE_OF_CONDUCT.md` and two images.
 
 <details>
-<summary>Upstream files changed in this fork that have no upstream author line, with a `Modified by` comment (41)</summary>
+<summary>Upstream files changed in this fork that have no upstream `작성자: 최진호` author line, with a `Modified by` comment (41)</summary>
 
 These files had no `작성자: 최진호` author line upstream, so there was no line to
 put the notice under. Each now carries a `Modified by potatohoney-p (2026)`
