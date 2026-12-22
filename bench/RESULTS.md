@@ -23,7 +23,7 @@ cold cache and once with the old cache payloads left in place (warm/stale).
 
 | Item | Value |
 | --- | --- |
-| Commit | `53dad81` on branch `portfolio-upgrade-2026-12`, clean working tree. Later commits change documentation, license notices and package metadata (`package.json`, `server.json`, `.github/FUNDING.yml`). The only edits to runtime files are one-line `Modified by` comments added in `551c5a9` (16 files under `lib/`); the scripts and lockfile are unchanged. |
+| Commit | `53dad81` on branch `portfolio-upgrade-2026-12`, clean working tree. Later commits change documentation, license notices and package metadata (`package.json`, `server.json`, `.github/FUNDING.yml`). The only other edits are one-line `Modified by` comments added in `551c5a9`: to runtime files (16 files under `lib/` and `assets/admin/index.html`, which the admin route serves) and to `setup.sh`, the Dockerfile, both compose files, both dotenv templates, 2 workflows and 15 files under `tests/unit/`. `scripts/` and the lockfile are unchanged. |
 | Date | 2026-12-21 |
 | Environment | Windows 11 with Git Bash (MINGW64), Node.js 26.1.0, npm 11.13.0, dependencies installed with `npm ci` from the committed `package-lock.json`. The harness documentation targets Node.js 24, which is what CI uses. |
 | Command | `npm run --silent eval:recall > bench/results/eval-recall-current.json` |

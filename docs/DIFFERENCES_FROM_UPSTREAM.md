@@ -190,9 +190,9 @@ counted here.
   describes the upstream workflow); 303 are identical to upstream and do not. `docs/Requirements.md` was deleted at import and was not restored.
 - A follow-up commit on the same branch added a
   `Modified by potatohoney-p (2026)` comment near the top of the 41 changed
-  upstream files that have no upstream author line but accept comments
-  (JavaScript, shell, YAML, the Dockerfile, the dotenv templates and the
-  admin console HTML). The 27 changed upstream files left without the line
+  upstream files that have no upstream `작성자: 최진호` author line but accept
+  comments (JavaScript, shell, YAML, the Dockerfile, the dotenv templates and
+  the admin console HTML). The 27 changed upstream files left without the line
   (23 Markdown documents, 3 JSON files and `LICENSE`) are listed under
   "What remains upstream code" below.
 - `LICENSE` is the upstream text verbatim plus one line,
