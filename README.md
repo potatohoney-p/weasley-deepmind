@@ -4,7 +4,7 @@
 
 # Weasley DeepMind
 
-Weasley DeepMind is a self-hosted memory server for AI agents. It stores small, typed memory fragments, links related evidence, and recalls the right context through MCP without forcing an entire conversation history back into every prompt.
+Weasley DeepMind is a self-hosted memory server for AI agents. It stores small, typed memory fragments, links related evidence, and recalls the right context through MCP without forcing an entire conversation history back into every prompt. The project is not affiliated with Google DeepMind.
 
 ## Origin and credits
 
